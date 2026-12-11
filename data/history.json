@@ -1,0 +1,399 @@
+[
+  {
+    "id": "h15-a",
+    "subject": "history",
+    "unitId": "h-2-4-15",
+    "type": "choice",
+    "prompt": "平安時代の終わりごろ、かな文字が広まったことで発達したものはどれ？",
+    "choices": [
+      "日本の言葉を生かした文学",
+      "火薬を使う戦い",
+      "活版印刷"
+    ],
+    "answer": "日本の言葉を生かした文学",
+    "explanation": "かな文字が使いやすくなり、日本の言葉で物語や日記などを書く文化が広がりました。",
+    "verified": false
+  },
+  {
+    "id": "h15-b",
+    "subject": "history",
+    "unitId": "h-2-4-15",
+    "type": "text",
+    "prompt": "平安時代に日本で生まれ、日本語を表すために使われた文字を何といいますか？",
+    "answers": [
+      "かな文字",
+      "仮名文字",
+      "かな"
+    ],
+    "answer": "かな文字",
+    "explanation": "漢字をもとにして作られた、ひらがなやカタカナなどをまとめて、かな文字といいます。",
+    "verified": false
+  },
+  {
+    "id": "h31-a",
+    "subject": "history",
+    "unitId": "h-3-1-1",
+    "type": "choice",
+    "prompt": "地方で土地を守るために武装し、力を強めた人々は何と呼ばれた？",
+    "choices": [
+      "武士",
+      "公家",
+      "町人"
+    ],
+    "answer": "武士",
+    "explanation": "土地を守るために武装した人々が武士です。しだいに各地で力を持つようになりました。",
+    "verified": false
+  },
+  {
+    "id": "h31-b",
+    "subject": "history",
+    "unitId": "h-3-1-1",
+    "type": "text",
+    "prompt": "武器を持って土地を守り、戦う力を持った人々を何といいますか？",
+    "answers": [
+      "武士"
+    ],
+    "answer": "武士",
+    "explanation": "武士は、武器を持って土地や主人を守った人々です。",
+    "verified": false
+  },
+  {
+    "id": "h32-a",
+    "subject": "history",
+    "unitId": "h-3-1-2",
+    "type": "choice",
+    "prompt": "平安時代の貴族の中で、政治の実権をにぎった一族として有名なのは？",
+    "choices": [
+      "藤原氏",
+      "源氏",
+      "北条氏"
+    ],
+    "answer": "藤原氏",
+    "explanation": "藤原氏は、天皇の親せきとなるなどして、平安時代の政治で大きな力を持ちました。",
+    "verified": false
+  },
+  {
+    "id": "h32-b",
+    "subject": "history",
+    "unitId": "h-3-1-2",
+    "type": "text",
+    "prompt": "平安時代に、摂政や関白として政治を動かした有力な貴族の一族は？",
+    "answers": [
+      "藤原氏",
+      "藤原"
+    ],
+    "answer": "藤原氏",
+    "explanation": "藤原氏は、摂政や関白の役職を通して政治を動かしました。",
+    "verified": false
+  },
+  {
+    "id": "h33-a",
+    "subject": "history",
+    "unitId": "h-3-1-3",
+    "type": "choice",
+    "prompt": "鎌倉幕府を開いた人物はだれ？",
+    "choices": [
+      "源頼朝",
+      "平清盛",
+      "足利尊氏"
+    ],
+    "answer": "源頼朝",
+    "explanation": "源頼朝は鎌倉を本拠地として武士の政権をつくりました。",
+    "verified": false
+  },
+  {
+    "id": "h33-b",
+    "subject": "history",
+    "unitId": "h-3-1-3",
+    "type": "text",
+    "prompt": "源頼朝が武士の政権を開いた場所はどこですか？",
+    "answers": [
+      "鎌倉"
+    ],
+    "answer": "鎌倉",
+    "explanation": "頼朝は鎌倉に幕府を開き、武士による政治の中心地としました。",
+    "verified": false
+  },
+  {
+    "id": "h34-a",
+    "subject": "history",
+    "unitId": "h-3-1-4",
+    "type": "choice",
+    "prompt": "武士が馬に乗って弓を射るなど、武芸を重んじた生き方を表す言葉はどれ？",
+    "choices": [
+      "弓馬の道",
+      "公地公民",
+      "楽市楽座"
+    ],
+    "answer": "弓馬の道",
+    "explanation": "弓馬の道は、弓や馬を使う武芸を大切にする武士のあり方を表す言葉です。",
+    "verified": false
+  },
+  {
+    "id": "h34-b",
+    "subject": "history",
+    "unitId": "h-3-1-4",
+    "type": "text",
+    "prompt": "弓を射たり馬に乗ったりする武芸を大切にする武士のあり方を、何の道といいますか？",
+    "answers": [
+      "弓馬の道"
+    ],
+    "answer": "弓馬の道",
+    "explanation": "弓馬の道は、武士が身につけるべき武芸や心構えを表します。",
+    "verified": false
+  },
+  {
+    "id": "h35-a",
+    "subject": "history",
+    "unitId": "h-3-1-5",
+    "type": "choice",
+    "prompt": "平氏の栄華とおとろえをえがいた軍記物語はどれ？",
+    "choices": [
+      "平家物語",
+      "枕草子",
+      "徒然草"
+    ],
+    "answer": "平家物語",
+    "explanation": "平家物語は、平氏の栄えた時代と、その後の敗北などをえがいた物語です。",
+    "verified": false
+  },
+  {
+    "id": "h35-b",
+    "subject": "history",
+    "unitId": "h-3-1-5",
+    "type": "text",
+    "prompt": "「祇園精舎の鐘の声」から始まることで知られる物語の名前は？",
+    "answers": [
+      "平家物語"
+    ],
+    "answer": "平家物語",
+    "explanation": "平家物語は、平氏を中心に武士の時代の出来事をえがいています。",
+    "verified": false
+  },
+  {
+    "id": "h326-a",
+    "subject": "history",
+    "unitId": "h-3-2-6",
+    "type": "choice",
+    "prompt": "13世紀にユーラシア大陸の広い範囲を支配した帝国を築いた人物は？",
+    "choices": [
+      "チンギス・ハン",
+      "始皇帝",
+      "アレクサンドロス大王"
+    ],
+    "answer": "チンギス・ハン",
+    "explanation": "チンギス・ハンはモンゴルの人々をまとめ、広大な帝国を築き始めました。",
+    "verified": false
+  },
+  {
+    "id": "h326-b",
+    "subject": "history",
+    "unitId": "h-3-2-6",
+    "type": "text",
+    "prompt": "モンゴル帝国を築き始めた人物の名を答えましょう。",
+    "answers": [
+      "チンギス・ハン",
+      "チンギスハン"
+    ],
+    "answer": "チンギス・ハン",
+    "explanation": "チンギス・ハンの勢力は、その後ユーラシア各地へ広がりました。",
+    "verified": false
+  },
+  {
+    "id": "h327-a",
+    "subject": "history",
+    "unitId": "h-3-2-7",
+    "type": "choice",
+    "prompt": "鎌倉時代、元が日本へ軍を送ったできごとは何と呼ばれる？",
+    "choices": [
+      "元寇",
+      "応仁の乱",
+      "承久の乱"
+    ],
+    "answer": "元寇",
+    "explanation": "元が日本へ軍を送った2度の戦いを、元寇と呼びます。",
+    "verified": false
+  },
+  {
+    "id": "h327-b",
+    "subject": "history",
+    "unitId": "h-3-2-7",
+    "type": "text",
+    "prompt": "鎌倉時代に元が日本へ攻めてきたできごとを何といいますか？",
+    "answers": [
+      "元寇"
+    ],
+    "answer": "元寇",
+    "explanation": "元寇では、鎌倉幕府が御家人を集めて九州北部などで防ぎました。",
+    "verified": false
+  },
+  {
+    "id": "h328-a",
+    "subject": "history",
+    "unitId": "h-3-2-8",
+    "type": "choice",
+    "prompt": "鎌倉時代に広がった、簡素で力強い美しさを特色とする文化は？",
+    "choices": [
+      "鎌倉文化",
+      "国風文化",
+      "天平文化"
+    ],
+    "answer": "鎌倉文化",
+    "explanation": "武士の力が強くなった時代には、力強さや実用性を感じさせる文化が発達しました。",
+    "verified": false
+  },
+  {
+    "id": "h328-b",
+    "subject": "history",
+    "unitId": "h-3-2-8",
+    "type": "text",
+    "prompt": "武士が活躍した鎌倉時代に発達した文化を何と呼びますか？",
+    "answers": [
+      "鎌倉文化"
+    ],
+    "answer": "鎌倉文化",
+    "explanation": "鎌倉文化には、武士や新しい仏教の広がりが影響しました。",
+    "verified": false
+  },
+  {
+    "id": "h329-a",
+    "subject": "history",
+    "unitId": "h-3-2-9",
+    "type": "choice",
+    "prompt": "中世に港や市で品物を売り買いし、遠くの地域とも結びついた活動は？",
+    "choices": [
+      "交易",
+      "荘園",
+      "惣"
+    ],
+    "answer": "交易",
+    "explanation": "交易は、地域や国をこえて品物を売り買いすることです。",
+    "verified": false
+  },
+  {
+    "id": "h329-b",
+    "subject": "history",
+    "unitId": "h-3-2-9",
+    "type": "text",
+    "prompt": "品物を売ったり買ったりして、地域どうしを結ぶ活動を何といいますか？",
+    "answers": [
+      "交易",
+      "貿易"
+    ],
+    "answer": "交易",
+    "explanation": "交易によって、品物だけでなく人や文化も行き来しました。",
+    "verified": false
+  },
+  {
+    "id": "h3210-a",
+    "subject": "history",
+    "unitId": "h-3-2-10",
+    "type": "choice",
+    "prompt": "中世の沖縄で、島々をまとめて栄えた王国はどれ？",
+    "choices": [
+      "琉球王国",
+      "蝦夷共和国",
+      "高麗王国"
+    ],
+    "answer": "琉球王国",
+    "explanation": "琉球王国は沖縄を中心に栄え、中国や日本などとの交易を行いました。",
+    "verified": false
+  },
+  {
+    "id": "h3210-b",
+    "subject": "history",
+    "unitId": "h-3-2-10",
+    "type": "text",
+    "prompt": "沖縄を中心に栄え、周辺地域との交易を行った王国は？",
+    "answers": [
+      "琉球王国"
+    ],
+    "answer": "琉球王国",
+    "explanation": "琉球王国は海上交易を通して、さまざまな地域とつながりました。",
+    "verified": false
+  },
+  {
+    "id": "h3311-a",
+    "subject": "history",
+    "unitId": "h-3-3-11",
+    "type": "choice",
+    "prompt": "中世の村で、住民が話し合い、力を合わせて自治を行うまとまりを何と呼ぶ？",
+    "choices": [
+      "惣",
+      "幕府",
+      "国司"
+    ],
+    "answer": "惣",
+    "explanation": "惣は、村人が協力して村の運営や決まりづくりを行う自治的なまとまりです。",
+    "verified": false
+  },
+  {
+    "id": "h3311-b",
+    "subject": "history",
+    "unitId": "h-3-3-11",
+    "type": "text",
+    "prompt": "中世の村人が力を合わせて運営した自治的な村のまとまりは？",
+    "answers": [
+      "惣"
+    ],
+    "answer": "惣",
+    "explanation": "村人たちは惣をつくり、共同で村の暮らしを支えました。",
+    "verified": false
+  },
+  {
+    "id": "h3312-a",
+    "subject": "history",
+    "unitId": "h-3-3-12",
+    "type": "choice",
+    "prompt": "下の身分の者が上の身分の者を倒す動きが広がった風潮を何という？",
+    "choices": [
+      "下剋上",
+      "公武合体",
+      "鎖国"
+    ],
+    "answer": "下剋上",
+    "explanation": "下剋上は、実力のある者が身分や主君をこえて上の立場に進む動きです。",
+    "verified": false
+  },
+  {
+    "id": "h3312-b",
+    "subject": "history",
+    "unitId": "h-3-3-12",
+    "type": "text",
+    "prompt": "実力のある者が上の身分の者をしのぐ風潮を何といいますか？",
+    "answers": [
+      "下剋上"
+    ],
+    "answer": "下剋上",
+    "explanation": "下剋上が広がると、身分が高いだけでは地位を保てなくなりました。",
+    "verified": false
+  },
+  {
+    "id": "h3313-a",
+    "subject": "history",
+    "unitId": "h-3-3-13",
+    "type": "choice",
+    "prompt": "室町時代に、能を大成した人物の組み合わせはどれ？",
+    "choices": [
+      "観阿弥・世阿弥",
+      "紫式部・清少納言",
+      "雪舟・狩野永徳"
+    ],
+    "answer": "観阿弥・世阿弥",
+    "explanation": "観阿弥と世阿弥は、能を芸能として大きく発展させました。",
+    "verified": false
+  },
+  {
+    "id": "h3313-b",
+    "subject": "history",
+    "unitId": "h-3-3-13",
+    "type": "text",
+    "prompt": "父と子で能を大成した、観阿弥ともう一人の人物はだれ？",
+    "answers": [
+      "世阿弥"
+    ],
+    "answer": "世阿弥",
+    "explanation": "世阿弥は観阿弥の子で、能の表現や演じ方を発展させました。",
+    "verified": false
+  }
+]

@@ -55,7 +55,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible
 }
 .brand strong, .brand small { display: block; }
 .brand strong { font-size: 1.05rem; }
-.brand small { color: var(--muted); font-size: .73rem; margin-top: 2px; }
+.brand small { color: var(--muted); font-size: 16px; margin-top: 2px; }
 .header-nav { display: flex; gap: 8px; }
 .nav-button, .button {
   border: 0;
@@ -68,8 +68,8 @@ button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible
 }
 .nav-button.active { color: #155da8; background: var(--blue-light); }
 .page-shell { max-width: 1120px; margin: 0 auto; padding: 30px 22px 50px; }
-.site-footer { padding: 18px; text-align: center; color: var(--muted); font-size: .8rem; }
-.eyebrow { margin: 0 0 8px; color: var(--blue); font-size: .78rem; font-weight: 800; letter-spacing: .04em; }
+.site-footer { padding: 18px; text-align: center; color: var(--muted); font-size: 16px; }
+.eyebrow { margin: 0 0 8px; color: var(--blue); font-size: 16px; font-weight: 800; letter-spacing: .04em; }
 h1, h2, h3, p { margin-top: 0; }
 h1 { margin-bottom: 10px; font-size: clamp(1.7rem, 5vw, 2.35rem); line-height: 1.3; }
 h2 { font-size: 1.35rem; margin-bottom: 14px; }
@@ -103,7 +103,7 @@ h3 { font-size: 1.05rem; margin-bottom: 9px; }
 .subject-dot { width: 13px; height: 13px; border-radius: 50%; background: var(--subject-color); }
 .subject-card h2 { margin: 0; }
 .unit-title { margin: 14px 0 5px; font-weight: 750; line-height: 1.55; }
-.unit-caption { margin: 0; color: var(--muted); font-size: .88rem; }
+.unit-caption { margin: 0; color: var(--muted); font-size: 16px; }
 .card-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: 18px; }
 .button.primary { color: #fff; background: var(--blue); }
 .button.secondary { color: #155da8; background: var(--blue-light); }
@@ -122,11 +122,11 @@ h3 { font-size: 1.05rem; margin-bottom: 9px; }
   font-weight: 700;
 }
 .mode-tab.selected { color: #155da8; border-color: #9dc8f0; background: var(--blue-light); }
-.mode-tab .count { margin-left: 5px; color: var(--muted); font-size: .78rem; }
+.mode-tab .count { margin-left: 5px; color: var(--muted); font-size: 16px; }
 .panel { padding: clamp(18px, 4vw, 28px); }
 .question-card { padding: clamp(20px, 5vw, 38px); }
 .question-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
-.pill { display: inline-flex; align-items: center; min-height: 31px; padding: 4px 12px; border-radius: 999px; background: #eef2f7; color: #43516a; font-size: .8rem; font-weight: 700; }
+.pill { display: inline-flex; align-items: center; min-height: 31px; padding: 4px 12px; border-radius: 999px; background: #eef2f7; color: #43516a; font-size: 16px; font-weight: 700; }
 .question-prompt { margin: 0 0 22px; font-size: 1.3rem; font-weight: 750; line-height: 1.65; }
 .option-list { display: grid; gap: 10px; }
 .option {
@@ -166,24 +166,53 @@ h3 { font-size: 1.05rem; margin-bottom: 9px; }
 .settings-form { display: grid; gap: 18px; max-width: 720px; }
 .field label { display: block; margin-bottom: 7px; font-weight: 750; }
 .field select { width: 100%; min-height: 52px; padding: 10px 12px; border: 1px solid #bcc9d8; border-radius: 10px; color: var(--ink); background: #fff; }
-.help-text { margin: 6px 0 0; color: var(--muted); font-size: .82rem; line-height: 1.55; }
+.help-text { margin: 6px 0 0; color: var(--muted); font-size: 16px; line-height: 1.55; }
 .settings-note { padding: 15px; border-radius: 12px; background: #f2f6fa; color: var(--muted); line-height: 1.6; }
 .empty-state { padding: 22px; text-align: center; border: 1px dashed #b6c4d5; border-radius: 14px; color: var(--muted); background: #fff; }
-.breadcrumb { display: flex; align-items: center; gap: 8px; margin-bottom: 20px; color: var(--muted); font-size: .84rem; }
+.breadcrumb { display: flex; align-items: center; gap: 8px; margin-bottom: 20px; color: var(--muted); font-size: 16px; }
 .text-button { padding: 0; border: 0; color: #155da8; background: none; font-weight: 700; text-decoration: underline; }
 .loading { color: var(--muted); }
+.tool-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:20px 0; }
+.tool-button { min-height:56px; border:1px solid var(--line); border-radius:14px; background:#fff; color:var(--ink); font-weight:750; }
+.record-row { display:grid; grid-template-columns:auto 1fr auto auto; align-items:center; gap:10px; min-height:58px; border-bottom:1px solid var(--line); }
+.notice {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+  padding: 13px 16px;
+  border: 1px solid #b7d6c6;
+  border-radius: 12px;
+  color: #165f42;
+  background: #e9f7ef;
+}
+.data-warning, .verification-list {
+  margin: 18px 0;
+  padding: 16px;
+  border: 1px solid #e8c474;
+  border-radius: 13px;
+  background: #fff9e9;
+}
+.data-warning h2 { margin-bottom: 8px; }
+.data-warning ul, .verification-list ul { margin-bottom: 0; padding-left: 24px; }
+.verification-list summary { cursor: pointer; font-weight: 750; }
+.verification-list li, .data-warning li { margin-top: 8px; line-height: 1.5; }
+.field .button { margin-top: 9px; }
 
 @media (max-width: 650px) {
   :root { font-size: 17px; }
   .site-header { min-height: 70px; padding: 10px 14px; }
   .brand-mark { width: 40px; height: 40px; }
-  .brand small { max-width: 175px; font-size: .67rem; }
+  .brand small { max-width: 175px; font-size: 16px; }
   .header-nav { gap: 3px; }
   .nav-button { min-height: 44px; padding: 8px 12px; }
   .page-shell { padding: 22px 14px 36px; }
   .hero { grid-template-columns: 1fr; gap: 18px; }
   .hero .button { width: 100%; }
   .subject-grid { grid-template-columns: 1fr; gap: 13px; margin: 17px 0; }
+  .tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .record-row { grid-template-columns: auto 1fr auto; }
   .answer-row { flex-direction: column; }
   .answer-row .button { width: 100%; }
 }
@@ -198,14 +227,16 @@ h3 { font-size: 1.05rem; margin-bottom: 9px; }
     </a>
     <nav class="header-nav" aria-label="メインメニュー">
       <button class="nav-button active" type="button" data-action="home">ホーム</button>
+      <button class="nav-button" type="button" data-action="cards">カード</button>
+      <button class="nav-button" type="button" data-action="creator">問題を作る</button>
       <button class="nav-button" type="button" data-action="settings">設定</button>
     </nav>
   </header>
-  <main id="app" class="page-shell" aria-live="polite">
+  <main id="app" class="page-shell">
     <p class="loading">学習データを読み込んでいます…</p>
   </main>
   <footer class="site-footer">学習の記録はこのブラウザに保存されます。</footer>
-  <script>window.MANABI_DATA = {"curriculum":{"subjects":[{"id":"history","name":"社会・歴史","color":"#9b5bca","units":[{"id":"h-2-4-15","title":"「以呂波」から「いろは」へ","code":"2-4 15"},{"id":"h-3-1-1","title":"武士の登場","code":"3-1 1"},{"id":"h-3-1-2","title":"貴族から武士へ","code":"3-1 2"},{"id":"h-3-1-3","title":"いざ鎌倉","code":"3-1 3"},{"id":"h-3-1-4","title":"弓馬の道","code":"3-1 4"},{"id":"h-3-1-5","title":"祇園精舎の鐘の声","code":"3-1 5"},{"id":"h-3-2-6","title":"大陸をまたぐモンゴル帝国","code":"3-2 6"},{"id":"h-3-2-7","title":"海から押し寄せる元軍","code":"3-2 7"},{"id":"h-3-2-8","title":"このごろ都にはやるもの","code":"3-2 8"},{"id":"h-3-2-9","title":"行き交う海賊船と貿易船","code":"3-2 9"},{"id":"h-3-2-10","title":"北と南で開かれた交易","code":"3-2 10"},{"id":"h-3-3-11","title":"団結する村、にぎわう町","code":"3-3 11"},{"id":"h-3-3-12","title":"下剋上の世へ","code":"3-3 12"},{"id":"h-3-3-13","title":"今につながる文化の芽生え","code":"3-3 13"}]},{"id":"science","name":"理科","color":"#258b72","units":[{"id":"s-3-force-daily","title":"日常生活のなかの力","chapter":"単元3・力の世界"},{"id":"s-3-force-measure","title":"力のはかり方","chapter":"単元3・力の世界"},{"id":"s-3-force-show","title":"力の表し方","chapter":"単元3・力の世界"},{"id":"s-3-force-balance","title":"力のつり合い","chapter":"単元3・力の世界"},{"id":"s-4-volcano-shape","title":"火山の姿からわかること","chapter":"単元4・第1章 火をふく大地"},{"id":"s-4-volcano-eruption","title":"火山の噴火によってふき出される物","chapter":"単元4・第1章 火をふく大地"},{"id":"s-4-volcano-rock","title":"火山の活動と火成岩","chapter":"単元4・第1章 火をふく大地"},{"id":"s-4-volcano-life","title":"火山とともにくらす","chapter":"単元4・第1章 火をふく大地"},{"id":"s-4-quake-wave","title":"地震のゆれの伝わり方","chapter":"単元4・第2章 動き続ける大地"},{"id":"s-4-quake-place","title":"地震が起こるところ","chapter":"単元4・第2章 動き続ける大地"},{"id":"s-4-quake-prepare","title":"地震に備えるために","chapter":"単元4・第2章 動き続ける大地"},{"id":"s-4-strata-form","title":"地層のなり立ち","chapter":"単元4・第3章 地層から読みとる大地の変化"},{"id":"s-4-strata-rock","title":"堆積岩","chapter":"単元4・第3章 地層から読みとる大地の変化"},{"id":"s-4-strata-fossil","title":"地層や化石からわかること","chapter":"単元4・第3章 地層から読みとる大地の変化"},{"id":"s-4-strata-change","title":"大地の変動","chapter":"単元4・第3章 地層から読みとる大地の変化"},{"id":"s-4-strata-history","title":"身近な大地の歴史","chapter":"単元4・第3章 地層から読みとる大地の変化"}]}],"initialCurrent":{"history":"h-3-1-4","science":"s-4-volcano-shape"}},"questions":[{"id":"h15-a","subject":"history","unitId":"h-2-4-15","type":"choice","prompt":"平安時代の終わりごろ、かな文字が広まったことで発達したものはどれ？","choices":["日本の言葉を生かした文学","火薬を使う戦い","活版印刷"],"answer":"日本の言葉を生かした文学","explanation":"かな文字が使いやすくなり、日本の言葉で物語や日記などを書く文化が広がりました。"},{"id":"h15-b","subject":"history","unitId":"h-2-4-15","type":"text","prompt":"平安時代に日本で生まれ、日本語を表すために使われた文字を何といいますか？","answers":["かな文字","仮名文字","かな"],"answer":"かな文字","explanation":"漢字をもとにして作られた、ひらがなやカタカナなどをまとめて、かな文字といいます。"},{"id":"h31-a","subject":"history","unitId":"h-3-1-1","type":"choice","prompt":"地方で土地を守るために武装し、力を強めた人々は何と呼ばれた？","choices":["武士","公家","町人"],"answer":"武士","explanation":"土地を守るために武装した人々が武士です。しだいに各地で力を持つようになりました。"},{"id":"h31-b","subject":"history","unitId":"h-3-1-1","type":"text","prompt":"武器を持って土地を守り、戦う力を持った人々を何といいますか？","answers":["武士"],"answer":"武士","explanation":"武士は、武器を持って土地や主人を守った人々です。"},{"id":"h32-a","subject":"history","unitId":"h-3-1-2","type":"choice","prompt":"平安時代の貴族の中で、政治の実権をにぎった一族として有名なのは？","choices":["藤原氏","源氏","北条氏"],"answer":"藤原氏","explanation":"藤原氏は、天皇の親せきとなるなどして、平安時代の政治で大きな力を持ちました。"},{"id":"h32-b","subject":"history","unitId":"h-3-1-2","type":"text","prompt":"平安時代に、摂政や関白として政治を動かした有力な貴族の一族は？","answers":["藤原氏","藤原"],"answer":"藤原氏","explanation":"藤原氏は、摂政や関白の役職を通して政治を動かしました。"},{"id":"h33-a","subject":"history","unitId":"h-3-1-3","type":"choice","prompt":"鎌倉幕府を開いた人物はだれ？","choices":["源頼朝","平清盛","足利尊氏"],"answer":"源頼朝","explanation":"源頼朝は鎌倉を本拠地として武士の政権をつくりました。"},{"id":"h33-b","subject":"history","unitId":"h-3-1-3","type":"text","prompt":"源頼朝が武士の政権を開いた場所はどこですか？","answers":["鎌倉"],"answer":"鎌倉","explanation":"頼朝は鎌倉に幕府を開き、武士による政治の中心地としました。"},{"id":"h34-a","subject":"history","unitId":"h-3-1-4","type":"choice","prompt":"武士が馬に乗って弓を射るなど、武芸を重んじた生き方を表す言葉はどれ？","choices":["弓馬の道","公地公民","楽市楽座"],"answer":"弓馬の道","explanation":"弓馬の道は、弓や馬を使う武芸を大切にする武士のあり方を表す言葉です。"},{"id":"h34-b","subject":"history","unitId":"h-3-1-4","type":"text","prompt":"弓を射たり馬に乗ったりする武芸を大切にする武士のあり方を、何の道といいますか？","answers":["弓馬の道"],"answer":"弓馬の道","explanation":"弓馬の道は、武士が身につけるべき武芸や心構えを表します。"},{"id":"h35-a","subject":"history","unitId":"h-3-1-5","type":"choice","prompt":"平氏の栄華とおとろえをえがいた軍記物語はどれ？","choices":["平家物語","枕草子","徒然草"],"answer":"平家物語","explanation":"平家物語は、平氏の栄えた時代と、その後の敗北などをえがいた物語です。"},{"id":"h35-b","subject":"history","unitId":"h-3-1-5","type":"text","prompt":"「祇園精舎の鐘の声」から始まることで知られる物語の名前は？","answers":["平家物語"],"answer":"平家物語","explanation":"平家物語は、平氏を中心に武士の時代の出来事をえがいています。"},{"id":"h326-a","subject":"history","unitId":"h-3-2-6","type":"choice","prompt":"13世紀にユーラシア大陸の広い範囲を支配した帝国を築いた人物は？","choices":["チンギス・ハン","始皇帝","アレクサンドロス大王"],"answer":"チンギス・ハン","explanation":"チンギス・ハンはモンゴルの人々をまとめ、広大な帝国を築き始めました。"},{"id":"h326-b","subject":"history","unitId":"h-3-2-6","type":"text","prompt":"モンゴル帝国を築き始めた人物の名を答えましょう。","answers":["チンギス・ハン","チンギスハン"],"answer":"チンギス・ハン","explanation":"チンギス・ハンの勢力は、その後ユーラシア各地へ広がりました。"},{"id":"h327-a","subject":"history","unitId":"h-3-2-7","type":"choice","prompt":"鎌倉時代、元が日本へ軍を送ったできごとは何と呼ばれる？","choices":["元寇","応仁の乱","承久の乱"],"answer":"元寇","explanation":"元が日本へ軍を送った2度の戦いを、元寇と呼びます。"},{"id":"h327-b","subject":"history","unitId":"h-3-2-7","type":"text","prompt":"鎌倉時代に元が日本へ攻めてきたできごとを何といいますか？","answers":["元寇"],"answer":"元寇","explanation":"元寇では、鎌倉幕府が御家人を集めて九州北部などで防ぎました。"},{"id":"h328-a","subject":"history","unitId":"h-3-2-8","type":"choice","prompt":"鎌倉時代に広がった、簡素で力強い美しさを特色とする文化は？","choices":["鎌倉文化","国風文化","天平文化"],"answer":"鎌倉文化","explanation":"武士の力が強くなった時代には、力強さや実用性を感じさせる文化が発達しました。"},{"id":"h328-b","subject":"history","unitId":"h-3-2-8","type":"text","prompt":"武士が活躍した鎌倉時代に発達した文化を何と呼びますか？","answers":["鎌倉文化"],"answer":"鎌倉文化","explanation":"鎌倉文化には、武士や新しい仏教の広がりが影響しました。"},{"id":"h329-a","subject":"history","unitId":"h-3-2-9","type":"choice","prompt":"中世に港や市で品物を売り買いし、遠くの地域とも結びついた活動は？","choices":["交易","荘園","惣"],"answer":"交易","explanation":"交易は、地域や国をこえて品物を売り買いすることです。"},{"id":"h329-b","subject":"history","unitId":"h-3-2-9","type":"text","prompt":"品物を売ったり買ったりして、地域どうしを結ぶ活動を何といいますか？","answers":["交易","貿易"],"answer":"交易","explanation":"交易によって、品物だけでなく人や文化も行き来しました。"},{"id":"h3210-a","subject":"history","unitId":"h-3-2-10","type":"choice","prompt":"中世の沖縄で、島々をまとめて栄えた王国はどれ？","choices":["琉球王国","蝦夷共和国","高麗王国"],"answer":"琉球王国","explanation":"琉球王国は沖縄を中心に栄え、中国や日本などとの交易を行いました。"},{"id":"h3210-b","subject":"history","unitId":"h-3-2-10","type":"text","prompt":"沖縄を中心に栄え、周辺地域との交易を行った王国は？","answers":["琉球王国"],"answer":"琉球王国","explanation":"琉球王国は海上交易を通して、さまざまな地域とつながりました。"},{"id":"h3311-a","subject":"history","unitId":"h-3-3-11","type":"choice","prompt":"中世の村で、住民が話し合い、力を合わせて自治を行うまとまりを何と呼ぶ？","choices":["惣","幕府","国司"],"answer":"惣","explanation":"惣は、村人が協力して村の運営や決まりづくりを行う自治的なまとまりです。"},{"id":"h3311-b","subject":"history","unitId":"h-3-3-11","type":"text","prompt":"中世の村人が力を合わせて運営した自治的な村のまとまりは？","answers":["惣"],"answer":"惣","explanation":"村人たちは惣をつくり、共同で村の暮らしを支えました。"},{"id":"h3312-a","subject":"history","unitId":"h-3-3-12","type":"choice","prompt":"下の身分の者が上の身分の者を倒す動きが広がった風潮を何という？","choices":["下剋上","公武合体","鎖国"],"answer":"下剋上","explanation":"下剋上は、実力のある者が身分や主君をこえて上の立場に進む動きです。"},{"id":"h3312-b","subject":"history","unitId":"h-3-3-12","type":"text","prompt":"実力のある者が上の身分の者をしのぐ風潮を何といいますか？","answers":["下剋上"],"answer":"下剋上","explanation":"下剋上が広がると、身分が高いだけでは地位を保てなくなりました。"},{"id":"h3313-a","subject":"history","unitId":"h-3-3-13","type":"choice","prompt":"室町時代に、能を大成した人物の組み合わせはどれ？","choices":["観阿弥・世阿弥","紫式部・清少納言","雪舟・狩野永徳"],"answer":"観阿弥・世阿弥","explanation":"観阿弥と世阿弥は、能を芸能として大きく発展させました。"},{"id":"h3313-b","subject":"history","unitId":"h-3-3-13","type":"text","prompt":"父と子で能を大成した、観阿弥ともう一人の人物はだれ？","answers":["世阿弥"],"answer":"世阿弥","explanation":"世阿弥は観阿弥の子で、能の表現や演じ方を発展させました。"},{"id":"s3d-a","subject":"science","unitId":"s-3-force-daily","type":"choice","prompt":"床の上の箱を押して動かすとき、箱に加えているものは？","choices":["力","温度","光"],"answer":"力","explanation":"物を押したり引いたりして動かすはたらきを、力といいます。"},{"id":"s3d-b","subject":"science","unitId":"s-3-force-daily","type":"text","prompt":"物を押したり引いたりして、動きや形を変えるはたらきを何といいますか？","answers":["力"],"answer":"力","explanation":"力がはたらくと、物の動きが変わったり、形が変わったりします。"},{"id":"s3m-a","subject":"science","unitId":"s-3-force-measure","type":"choice","prompt":"ばねののびを利用して、力の大きさを測る器具はどれ？","choices":["ばねばかり","温度計","メスシリンダー"],"answer":"ばねばかり","explanation":"ばねばかりは、力が大きいほどばねがよくのびる性質を利用します。"},{"id":"s3m-b","subject":"science","unitId":"s-3-force-measure","type":"text","prompt":"ばねののびを使って力の大きさを測る道具は何ですか？","answers":["ばねばかり","ばね秤"],"answer":"ばねばかり","explanation":"ばねばかりの目盛りを読み、力の大きさを調べます。"},{"id":"s3s-a","subject":"science","unitId":"s-3-force-show","type":"choice","prompt":"力を図で表すとき、矢印の向きが表すものは？","choices":["力の向き","力を受ける物の色","物の温度"],"answer":"力の向き","explanation":"力の矢印は、矢印の向きで力の向きを、長さで力の大きさを表します。"},{"id":"s3s-b","subject":"science","unitId":"s-3-force-show","type":"text","prompt":"力を矢印で表したとき、矢印の長さで表すのは何ですか？","answers":["力の大きさ"],"answer":"力の大きさ","explanation":"矢印が長いほど、表している力は大きくなります。"},{"id":"s3b-a","subject":"science","unitId":"s-3-force-balance","type":"choice","prompt":"一つの物体に二つの力がはたらいても、物体が動き出さない状態を何という？","choices":["力がつり合っている","力が消えている","力が増えている"],"answer":"力がつり合っている","explanation":"反対向きで大きさが等しい二つの力がはたらくと、力はつり合います。"},{"id":"s3b-b","subject":"science","unitId":"s-3-force-balance","type":"text","prompt":"反対向きで大きさが等しい二つの力がはたらく状態を何といいますか？","answers":["力のつり合い","つり合い","力がつり合っている"],"answer":"力のつり合い","explanation":"二つの力がつり合うと、物体の運動の状態は変わりません。"},{"id":"s4vs-a","subject":"science","unitId":"s-4-volcano-shape","type":"choice","prompt":"ねばりけの強い溶岩が多い火山は、どんな形になりやすい？","choices":["盛り上がった急な形","広くなだらかな形","火口のない平らな形"],"answer":"盛り上がった急な形","explanation":"ねばりけが強い溶岩は遠くまで流れにくく、火口の近くにたまりやすいため、急な形になりやすいです。"},{"id":"s4vs-b","subject":"science","unitId":"s-4-volcano-shape","type":"text","prompt":"溶岩のねばりけが強い火山は、斜面が急になりやすいですか、ゆるやかになりやすいですか？","answers":["急","急になりやすい"],"answer":"急","explanation":"ねばりけの強い溶岩は流れにくく、火口の近くに積み重なるため、斜面が急になりやすいです。"},{"id":"s4ve-a","subject":"science","unitId":"s-4-volcano-eruption","type":"choice","prompt":"火山の噴火で、火口から空中に飛び出す細かな粒を何という？","choices":["火山灰","砂糖","水蒸気だけ"],"answer":"火山灰","explanation":"火山灰は、噴火で飛び出す細かな岩石や鉱物の粒です。"},{"id":"s4ve-b","subject":"science","unitId":"s-4-volcano-eruption","type":"text","prompt":"噴火で空中に飛び出す、細かな岩石や鉱物の粒を何といいますか？","answers":["火山灰"],"answer":"火山灰","explanation":"火山灰は風に運ばれて、火口から遠くまで降ることがあります。"},{"id":"s4vr-a","subject":"science","unitId":"s-4-volcano-rock","type":"choice","prompt":"マグマが冷えて固まってできた岩石をまとめて何という？","choices":["火成岩","堆積岩","石灰岩"],"answer":"火成岩","explanation":"マグマが冷え固まってできた岩石を火成岩といいます。"},{"id":"s4vr-b","subject":"science","unitId":"s-4-volcano-rock","type":"text","prompt":"マグマが冷え固まってできる岩石の仲間は何ですか？","answers":["火成岩"],"answer":"火成岩","explanation":"火成岩には、地下深くでゆっくり固まったものや、地表近くで急に固まったものがあります。"},{"id":"s4vl-a","subject":"science","unitId":"s-4-volcano-life","type":"choice","prompt":"火山の近くで暮らす人が、噴火に備えて日ごろ確認しておくとよいものは？","choices":["避難場所と避難経路","星座の名前","潮の満ち引きだけ"],"answer":"避難場所と避難経路","explanation":"噴火のとき安全に行動できるよう、自治体の情報を確かめ、避難場所や道を家族で確認しておきます。"},{"id":"s4vl-b","subject":"science","unitId":"s-4-volcano-life","type":"text","prompt":"噴火に備えて、自分の地域の避難する場所を示した地図を何といいますか？","answers":["ハザードマップ"],"answer":"ハザードマップ","explanation":"ハザードマップには、災害の危険がある場所や避難先などが示されています。"},{"id":"s4qw-a","subject":"science","unitId":"s-4-quake-wave","type":"choice","prompt":"地震が起きたとき、最初に伝わる小さなゆれを何という？","choices":["初期微動","主要動","余震"],"answer":"初期微動","explanation":"初期微動は、主要動より先に届く小さなゆれです。"},{"id":"s4qw-b","subject":"science","unitId":"s-4-quake-wave","type":"text","prompt":"地震で、主要動より先に伝わる小さなゆれを何といいますか？","answers":["初期微動"],"answer":"初期微動","explanation":"初期微動はP波によるゆれで、そのあとに大きな主要動が届きます。"},{"id":"s4qp-a","subject":"science","unitId":"s-4-quake-place","type":"choice","prompt":"地震が地下で発生した場所を何という？","choices":["震源","震央","火口"],"answer":"震源","explanation":"震源は、地震が地下で発生した場所です。地表で震源の真上にあたる地点は震央です。"},{"id":"s4qp-b","subject":"science","unitId":"s-4-quake-place","type":"text","prompt":"地震が地下で発生した場所を何といいますか？","answers":["震源"],"answer":"震源","explanation":"震源の真上にあたる地表の地点を震央といいます。"},{"id":"s4qa-a","subject":"science","unitId":"s-4-quake-prepare","type":"choice","prompt":"地震への備えとして、家具の置き方で大切なことは？","choices":["倒れないように固定する","高い棚の上に重い物を置く","出口の前に置く"],"answer":"倒れないように固定する","explanation":"家具が倒れるとけがや避難の妨げになるため、固定し、出口をふさがないようにします。"},{"id":"s4qa-b","subject":"science","unitId":"s-4-quake-prepare","type":"text","prompt":"地震に備え、家具が倒れないようにしておくことを何といいますか？","answers":["家具の固定","固定"],"answer":"家具の固定","explanation":"家具を固定し、非常持ち出し品を準備するなど、できる備えをしておきましょう。"},{"id":"s4sf-a","subject":"science","unitId":"s-4-strata-form","type":"choice","prompt":"れきや砂、泥などが積み重なってできたものを何という？","choices":["地層","火口","震源"],"answer":"地層","explanation":"れきや砂、泥などが積み重なり、層のようになったものを地層といいます。"},{"id":"s4sf-b","subject":"science","unitId":"s-4-strata-form","type":"text","prompt":"れき・砂・泥などが積み重なってできた層を何といいますか？","answers":["地層"],"answer":"地層","explanation":"地層を調べると、その場所の大地の過去を知る手がかりになります。"},{"id":"s4sr-a","subject":"science","unitId":"s-4-strata-rock","type":"choice","prompt":"砂や泥などが積もり、長い時間をかけて固まった岩石を何という？","choices":["堆積岩","火成岩","結晶"],"answer":"堆積岩","explanation":"堆積物が押し固められてできた岩石を堆積岩といいます。"},{"id":"s4sr-b","subject":"science","unitId":"s-4-strata-rock","type":"text","prompt":"積もったれき・砂・泥などが固まってできた岩石を何といいますか？","answers":["堆積岩"],"answer":"堆積岩","explanation":"堆積岩には、粒の大きさやもとになった物質によるちがいがあります。"},{"id":"s4ss-a","subject":"science","unitId":"s-4-strata-fossil","type":"choice","prompt":"地層の中から見つかり、昔の生物のようすを伝えるものは？","choices":["化石","溶岩","火山弾"],"answer":"化石","explanation":"化石は、昔の生物のからだや生活のあとが地層に残ったものです。"},{"id":"s4ss-b","subject":"science","unitId":"s-4-strata-fossil","type":"text","prompt":"地層に残された昔の生物のからだや生活のあとを何といいますか？","answers":["化石"],"answer":"化石","explanation":"化石から、地層ができた時代の環境や生物を考えることができます。"},{"id":"s4sc-a","subject":"science","unitId":"s-4-strata-change","type":"choice","prompt":"地層が横から強く押されて曲がった構造を何という？","choices":["しゅう曲","断層","火道"],"answer":"しゅう曲","explanation":"地層が横から押されて曲がった構造を、しゅう曲といいます。"},{"id":"s4sc-b","subject":"science","unitId":"s-4-strata-change","type":"text","prompt":"地層が横から押され、曲がってできた構造を何といいますか？","answers":["しゅう曲","褶曲"],"answer":"しゅう曲","explanation":"地層に大きな力が加わると、曲がったり、ずれたりすることがあります。"},{"id":"s4sh-a","subject":"science","unitId":"s-4-strata-history","type":"choice","prompt":"地層や化石を観察すると、何をたどる手がかりになる？","choices":["その土地の大地の歴史","明日の天気","星の動きだけ"],"answer":"その土地の大地の歴史","explanation":"地層の重なりや化石を調べると、その土地で過去に起きた変化を考えられます。"},{"id":"s4sh-b","subject":"science","unitId":"s-4-strata-history","type":"text","prompt":"地層や化石を手がかりに考える、その土地の過去の変化を何といいますか？","answers":["大地の歴史","土地の歴史"],"answer":"大地の歴史","explanation":"身近な崖や地形にも、長い時間にわたる大地の変化が記録されています。"}]};</script>
+  <script>window.MANABI_DATA = {"curriculum":{"subjects":[{"id":"history","name":"社会・歴史","color":"#9b5bca","units":[{"id":"h-2-4-15","title":"「以呂波」から「いろは」へ","code":"2-4 15"},{"id":"h-3-1-1","title":"武士の登場","code":"3-1 1"},{"id":"h-3-1-2","title":"貴族から武士へ","code":"3-1 2"},{"id":"h-3-1-3","title":"いざ鎌倉","code":"3-1 3"},{"id":"h-3-1-4","title":"弓馬の道","code":"3-1 4"},{"id":"h-3-1-5","title":"祇園精舎の鐘の声","code":"3-1 5"},{"id":"h-3-2-6","title":"大陸をまたぐモンゴル帝国","code":"3-2 6"},{"id":"h-3-2-7","title":"海から押し寄せる元軍","code":"3-2 7"},{"id":"h-3-2-8","title":"このごろ都にはやるもの","code":"3-2 8"},{"id":"h-3-2-9","title":"行き交う海賊船と貿易船","code":"3-2 9"},{"id":"h-3-2-10","title":"北と南で開かれた交易","code":"3-2 10"},{"id":"h-3-3-11","title":"団結する村、にぎわう町","code":"3-3 11"},{"id":"h-3-3-12","title":"下剋上の世へ","code":"3-3 12"},{"id":"h-3-3-13","title":"今につながる文化の芽生え","code":"3-3 13"}]},{"id":"science","name":"理科","color":"#258b72","units":[{"id":"s-3-force-daily","title":"日常生活のなかの力","chapter":"単元3・力の世界"},{"id":"s-3-force-measure","title":"力のはかり方","chapter":"単元3・力の世界"},{"id":"s-3-force-show","title":"力の表し方","chapter":"単元3・力の世界"},{"id":"s-3-force-balance","title":"力のつり合い","chapter":"単元3・力の世界"},{"id":"s-4-volcano-shape","title":"火山の姿からわかること","chapter":"単元4・第1章 火をふく大地"},{"id":"s-4-volcano-eruption","title":"火山の噴火によってふき出される物","chapter":"単元4・第1章 火をふく大地"},{"id":"s-4-volcano-rock","title":"火山の活動と火成岩","chapter":"単元4・第1章 火をふく大地"},{"id":"s-4-volcano-life","title":"火山とともにくらす","chapter":"単元4・第1章 火をふく大地"},{"id":"s-4-quake-wave","title":"地震のゆれの伝わり方","chapter":"単元4・第2章 動き続ける大地"},{"id":"s-4-quake-place","title":"地震が起こるところ","chapter":"単元4・第2章 動き続ける大地"},{"id":"s-4-quake-prepare","title":"地震に備えるために","chapter":"単元4・第2章 動き続ける大地"},{"id":"s-4-strata-form","title":"地層のなり立ち","chapter":"単元4・第3章 地層から読みとる大地の変化"},{"id":"s-4-strata-rock","title":"堆積岩","chapter":"単元4・第3章 地層から読みとる大地の変化"},{"id":"s-4-strata-fossil","title":"地層や化石からわかること","chapter":"単元4・第3章 地層から読みとる大地の変化"},{"id":"s-4-strata-change","title":"大地の変動","chapter":"単元4・第3章 地層から読みとる大地の変化"},{"id":"s-4-strata-history","title":"身近な大地の歴史","chapter":"単元4・第3章 地層から読みとる大地の変化"}]},{"id":"geography","name":"社会・地理","color":"#3188a8","units":[{"id":"g-europe-overview","title":"ヨーロッパをながめて","chapter":"ヨーロッパ州"},{"id":"g-europe-union","title":"ヨーロッパの統合とその課題","chapter":"ヨーロッパ州"},{"id":"g-europe-agriculture","title":"ヨーロッパの農業のいま","chapter":"ヨーロッパ州"},{"id":"g-europe-industry","title":"国境を越える工業生産","chapter":"ヨーロッパ州"},{"id":"g-europe-sustainability","title":"持続可能な社会づくり","chapter":"ヨーロッパ州"},{"id":"g-europe-russia","title":"広い国土をもつロシア連邦","chapter":"ヨーロッパ州"},{"id":"g-africa-overview","title":"アフリカをながめて","chapter":"アフリカ州"}]},{"id":"japanese","name":"国語","color":"#c46a45","units":[]},{"id":"english","name":"英語","color":"#4a72c4","units":[]},{"id":"math","name":"数学","color":"#c84b64","units":[]}],"initialCurrent":{"history":"h-3-1-4","science":"s-4-volcano-shape","geography":"g-europe-russia"}},"questions":[{"id":"h15-a","subject":"history","unitId":"h-2-4-15","type":"choice","prompt":"平安時代の終わりごろ、かな文字が広まったことで発達したものはどれ？","choices":["日本の言葉を生かした文学","火薬を使う戦い","活版印刷"],"answer":"日本の言葉を生かした文学","explanation":"かな文字が使いやすくなり、日本の言葉で物語や日記などを書く文化が広がりました。","verified":false},{"id":"h15-b","subject":"history","unitId":"h-2-4-15","type":"text","prompt":"平安時代に日本で生まれ、日本語を表すために使われた文字を何といいますか？","answers":["かな文字","仮名文字","かな"],"answer":"かな文字","explanation":"漢字をもとにして作られた、ひらがなやカタカナなどをまとめて、かな文字といいます。","verified":false},{"id":"h31-a","subject":"history","unitId":"h-3-1-1","type":"choice","prompt":"地方で土地を守るために武装し、力を強めた人々は何と呼ばれた？","choices":["武士","公家","町人"],"answer":"武士","explanation":"土地を守るために武装した人々が武士です。しだいに各地で力を持つようになりました。","verified":false},{"id":"h31-b","subject":"history","unitId":"h-3-1-1","type":"text","prompt":"武器を持って土地を守り、戦う力を持った人々を何といいますか？","answers":["武士"],"answer":"武士","explanation":"武士は、武器を持って土地や主人を守った人々です。","verified":false},{"id":"h32-a","subject":"history","unitId":"h-3-1-2","type":"choice","prompt":"平安時代の貴族の中で、政治の実権をにぎった一族として有名なのは？","choices":["藤原氏","源氏","北条氏"],"answer":"藤原氏","explanation":"藤原氏は、天皇の親せきとなるなどして、平安時代の政治で大きな力を持ちました。","verified":false},{"id":"h32-b","subject":"history","unitId":"h-3-1-2","type":"text","prompt":"平安時代に、摂政や関白として政治を動かした有力な貴族の一族は？","answers":["藤原氏","藤原"],"answer":"藤原氏","explanation":"藤原氏は、摂政や関白の役職を通して政治を動かしました。","verified":false},{"id":"h33-a","subject":"history","unitId":"h-3-1-3","type":"choice","prompt":"鎌倉幕府を開いた人物はだれ？","choices":["源頼朝","平清盛","足利尊氏"],"answer":"源頼朝","explanation":"源頼朝は鎌倉を本拠地として武士の政権をつくりました。","verified":false},{"id":"h33-b","subject":"history","unitId":"h-3-1-3","type":"text","prompt":"源頼朝が武士の政権を開いた場所はどこですか？","answers":["鎌倉"],"answer":"鎌倉","explanation":"頼朝は鎌倉に幕府を開き、武士による政治の中心地としました。","verified":false},{"id":"h34-a","subject":"history","unitId":"h-3-1-4","type":"choice","prompt":"武士が馬に乗って弓を射るなど、武芸を重んじた生き方を表す言葉はどれ？","choices":["弓馬の道","公地公民","楽市楽座"],"answer":"弓馬の道","explanation":"弓馬の道は、弓や馬を使う武芸を大切にする武士のあり方を表す言葉です。","verified":false},{"id":"h34-b","subject":"history","unitId":"h-3-1-4","type":"text","prompt":"弓を射たり馬に乗ったりする武芸を大切にする武士のあり方を、何の道といいますか？","answers":["弓馬の道"],"answer":"弓馬の道","explanation":"弓馬の道は、武士が身につけるべき武芸や心構えを表します。","verified":false},{"id":"h35-a","subject":"history","unitId":"h-3-1-5","type":"choice","prompt":"平氏の栄華とおとろえをえがいた軍記物語はどれ？","choices":["平家物語","枕草子","徒然草"],"answer":"平家物語","explanation":"平家物語は、平氏の栄えた時代と、その後の敗北などをえがいた物語です。","verified":false},{"id":"h35-b","subject":"history","unitId":"h-3-1-5","type":"text","prompt":"「祇園精舎の鐘の声」から始まることで知られる物語の名前は？","answers":["平家物語"],"answer":"平家物語","explanation":"平家物語は、平氏を中心に武士の時代の出来事をえがいています。","verified":false},{"id":"h326-a","subject":"history","unitId":"h-3-2-6","type":"choice","prompt":"13世紀にユーラシア大陸の広い範囲を支配した帝国を築いた人物は？","choices":["チンギス・ハン","始皇帝","アレクサンドロス大王"],"answer":"チンギス・ハン","explanation":"チンギス・ハンはモンゴルの人々をまとめ、広大な帝国を築き始めました。","verified":false},{"id":"h326-b","subject":"history","unitId":"h-3-2-6","type":"text","prompt":"モンゴル帝国を築き始めた人物の名を答えましょう。","answers":["チンギス・ハン","チンギスハン"],"answer":"チンギス・ハン","explanation":"チンギス・ハンの勢力は、その後ユーラシア各地へ広がりました。","verified":false},{"id":"h327-a","subject":"history","unitId":"h-3-2-7","type":"choice","prompt":"鎌倉時代、元が日本へ軍を送ったできごとは何と呼ばれる？","choices":["元寇","応仁の乱","承久の乱"],"answer":"元寇","explanation":"元が日本へ軍を送った2度の戦いを、元寇と呼びます。","verified":false},{"id":"h327-b","subject":"history","unitId":"h-3-2-7","type":"text","prompt":"鎌倉時代に元が日本へ攻めてきたできごとを何といいますか？","answers":["元寇"],"answer":"元寇","explanation":"元寇では、鎌倉幕府が御家人を集めて九州北部などで防ぎました。","verified":false},{"id":"h328-a","subject":"history","unitId":"h-3-2-8","type":"choice","prompt":"鎌倉時代に広がった、簡素で力強い美しさを特色とする文化は？","choices":["鎌倉文化","国風文化","天平文化"],"answer":"鎌倉文化","explanation":"武士の力が強くなった時代には、力強さや実用性を感じさせる文化が発達しました。","verified":false},{"id":"h328-b","subject":"history","unitId":"h-3-2-8","type":"text","prompt":"武士が活躍した鎌倉時代に発達した文化を何と呼びますか？","answers":["鎌倉文化"],"answer":"鎌倉文化","explanation":"鎌倉文化には、武士や新しい仏教の広がりが影響しました。","verified":false},{"id":"h329-a","subject":"history","unitId":"h-3-2-9","type":"choice","prompt":"中世に港や市で品物を売り買いし、遠くの地域とも結びついた活動は？","choices":["交易","荘園","惣"],"answer":"交易","explanation":"交易は、地域や国をこえて品物を売り買いすることです。","verified":false},{"id":"h329-b","subject":"history","unitId":"h-3-2-9","type":"text","prompt":"品物を売ったり買ったりして、地域どうしを結ぶ活動を何といいますか？","answers":["交易","貿易"],"answer":"交易","explanation":"交易によって、品物だけでなく人や文化も行き来しました。","verified":false},{"id":"h3210-a","subject":"history","unitId":"h-3-2-10","type":"choice","prompt":"中世の沖縄で、島々をまとめて栄えた王国はどれ？","choices":["琉球王国","蝦夷共和国","高麗王国"],"answer":"琉球王国","explanation":"琉球王国は沖縄を中心に栄え、中国や日本などとの交易を行いました。","verified":false},{"id":"h3210-b","subject":"history","unitId":"h-3-2-10","type":"text","prompt":"沖縄を中心に栄え、周辺地域との交易を行った王国は？","answers":["琉球王国"],"answer":"琉球王国","explanation":"琉球王国は海上交易を通して、さまざまな地域とつながりました。","verified":false},{"id":"h3311-a","subject":"history","unitId":"h-3-3-11","type":"choice","prompt":"中世の村で、住民が話し合い、力を合わせて自治を行うまとまりを何と呼ぶ？","choices":["惣","幕府","国司"],"answer":"惣","explanation":"惣は、村人が協力して村の運営や決まりづくりを行う自治的なまとまりです。","verified":false},{"id":"h3311-b","subject":"history","unitId":"h-3-3-11","type":"text","prompt":"中世の村人が力を合わせて運営した自治的な村のまとまりは？","answers":["惣"],"answer":"惣","explanation":"村人たちは惣をつくり、共同で村の暮らしを支えました。","verified":false},{"id":"h3312-a","subject":"history","unitId":"h-3-3-12","type":"choice","prompt":"下の身分の者が上の身分の者を倒す動きが広がった風潮を何という？","choices":["下剋上","公武合体","鎖国"],"answer":"下剋上","explanation":"下剋上は、実力のある者が身分や主君をこえて上の立場に進む動きです。","verified":false},{"id":"h3312-b","subject":"history","unitId":"h-3-3-12","type":"text","prompt":"実力のある者が上の身分の者をしのぐ風潮を何といいますか？","answers":["下剋上"],"answer":"下剋上","explanation":"下剋上が広がると、身分が高いだけでは地位を保てなくなりました。","verified":false},{"id":"h3313-a","subject":"history","unitId":"h-3-3-13","type":"choice","prompt":"室町時代に、能を大成した人物の組み合わせはどれ？","choices":["観阿弥・世阿弥","紫式部・清少納言","雪舟・狩野永徳"],"answer":"観阿弥・世阿弥","explanation":"観阿弥と世阿弥は、能を芸能として大きく発展させました。","verified":false},{"id":"h3313-b","subject":"history","unitId":"h-3-3-13","type":"text","prompt":"父と子で能を大成した、観阿弥ともう一人の人物はだれ？","answers":["世阿弥"],"answer":"世阿弥","explanation":"世阿弥は観阿弥の子で、能の表現や演じ方を発展させました。","verified":false},{"id":"s3d-a","subject":"science","unitId":"s-3-force-daily","type":"choice","prompt":"床の上の箱を押して動かすとき、箱に加えているものは？","choices":["力","温度","光"],"answer":"力","explanation":"物を押したり引いたりして動かすはたらきを、力といいます。","verified":false},{"id":"s3d-b","subject":"science","unitId":"s-3-force-daily","type":"text","prompt":"物を押したり引いたりして、動きや形を変えるはたらきを何といいますか？","answers":["力"],"answer":"力","explanation":"力がはたらくと、物の動きが変わったり、形が変わったりします。","verified":false},{"id":"s3m-a","subject":"science","unitId":"s-3-force-measure","type":"choice","prompt":"ばねののびを利用して、力の大きさを測る器具はどれ？","choices":["ばねばかり","温度計","メスシリンダー"],"answer":"ばねばかり","explanation":"ばねばかりは、力が大きいほどばねがよくのびる性質を利用します。","verified":false},{"id":"s3m-b","subject":"science","unitId":"s-3-force-measure","type":"text","prompt":"ばねののびを使って力の大きさを測る道具は何ですか？","answers":["ばねばかり","ばね秤"],"answer":"ばねばかり","explanation":"ばねばかりの目盛りを読み、力の大きさを調べます。","verified":false},{"id":"s3s-a","subject":"science","unitId":"s-3-force-show","type":"choice","prompt":"力を図で表すとき、矢印の向きが表すものは？","choices":["力の向き","力を受ける物の色","物の温度"],"answer":"力の向き","explanation":"力の矢印は、矢印の向きで力の向きを、長さで力の大きさを表します。","verified":false},{"id":"s3s-b","subject":"science","unitId":"s-3-force-show","type":"text","prompt":"力を矢印で表したとき、矢印の長さで表すのは何ですか？","answers":["力の大きさ"],"answer":"力の大きさ","explanation":"矢印が長いほど、表している力は大きくなります。","verified":false},{"id":"s3b-a","subject":"science","unitId":"s-3-force-balance","type":"choice","prompt":"一つの物体に二つの力がはたらいても、物体が動き出さない状態を何という？","choices":["力がつり合っている","力が消えている","力が増えている"],"answer":"力がつり合っている","explanation":"反対向きで大きさが等しい二つの力がはたらくと、力はつり合います。","verified":false},{"id":"s3b-b","subject":"science","unitId":"s-3-force-balance","type":"text","prompt":"反対向きで大きさが等しい二つの力がはたらく状態を何といいますか？","answers":["力のつり合い","つり合い","力がつり合っている"],"answer":"力のつり合い","explanation":"二つの力がつり合うと、物体の運動の状態は変わりません。","verified":false},{"id":"s4vs-a","subject":"science","unitId":"s-4-volcano-shape","type":"choice","prompt":"ねばりけの強い溶岩が多い火山は、どんな形になりやすい？","choices":["盛り上がった急な形","広くなだらかな形","火口のない平らな形"],"answer":"盛り上がった急な形","explanation":"ねばりけが強い溶岩は遠くまで流れにくく、火口の近くにたまりやすいため、急な形になりやすいです。","verified":false},{"id":"s4vs-b","subject":"science","unitId":"s-4-volcano-shape","type":"text","prompt":"溶岩のねばりけが強い火山は、斜面が急になりやすいですか、ゆるやかになりやすいですか？","answers":["急","急になりやすい"],"answer":"急","explanation":"ねばりけの強い溶岩は流れにくく、火口の近くに積み重なるため、斜面が急になりやすいです。","verified":false},{"id":"s4ve-a","subject":"science","unitId":"s-4-volcano-eruption","type":"choice","prompt":"火山の噴火で、火口から空中に飛び出す細かな粒を何という？","choices":["火山灰","砂糖","水蒸気だけ"],"answer":"火山灰","explanation":"火山灰は、噴火で飛び出す細かな岩石や鉱物の粒です。","verified":false},{"id":"s4ve-b","subject":"science","unitId":"s-4-volcano-eruption","type":"text","prompt":"噴火で空中に飛び出す、細かな岩石や鉱物の粒を何といいますか？","answers":["火山灰"],"answer":"火山灰","explanation":"火山灰は風に運ばれて、火口から遠くまで降ることがあります。","verified":false},{"id":"s4vr-a","subject":"science","unitId":"s-4-volcano-rock","type":"choice","prompt":"マグマが冷えて固まってできた岩石をまとめて何という？","choices":["火成岩","堆積岩","石灰岩"],"answer":"火成岩","explanation":"マグマが冷え固まってできた岩石を火成岩といいます。","verified":false},{"id":"s4vr-b","subject":"science","unitId":"s-4-volcano-rock","type":"text","prompt":"マグマが冷え固まってできる岩石の仲間は何ですか？","answers":["火成岩"],"answer":"火成岩","explanation":"火成岩には、地下深くでゆっくり固まったものや、地表近くで急に固まったものがあります。","verified":false},{"id":"s4vl-a","subject":"science","unitId":"s-4-volcano-life","type":"choice","prompt":"火山の近くで暮らす人が、噴火に備えて日ごろ確認しておくとよいものは？","choices":["避難場所と避難経路","星座の名前","潮の満ち引きだけ"],"answer":"避難場所と避難経路","explanation":"噴火のとき安全に行動できるよう、自治体の情報を確かめ、避難場所や道を家族で確認しておきます。","verified":false},{"id":"s4vl-b","subject":"science","unitId":"s-4-volcano-life","type":"text","prompt":"噴火に備えて、自分の地域の避難する場所を示した地図を何といいますか？","answers":["ハザードマップ"],"answer":"ハザードマップ","explanation":"ハザードマップには、災害の危険がある場所や避難先などが示されています。","verified":false},{"id":"s4qw-a","subject":"science","unitId":"s-4-quake-wave","type":"choice","prompt":"地震が起きたとき、最初に伝わる小さなゆれを何という？","choices":["初期微動","主要動","余震"],"answer":"初期微動","explanation":"初期微動は、主要動より先に届く小さなゆれです。","verified":false},{"id":"s4qw-b","subject":"science","unitId":"s-4-quake-wave","type":"text","prompt":"地震で、主要動より先に伝わる小さなゆれを何といいますか？","answers":["初期微動"],"answer":"初期微動","explanation":"初期微動はP波によるゆれで、そのあとに大きな主要動が届きます。","verified":false},{"id":"s4qp-a","subject":"science","unitId":"s-4-quake-place","type":"choice","prompt":"地震が地下で発生した場所を何という？","choices":["震源","震央","火口"],"answer":"震源","explanation":"震源は、地震が地下で発生した場所です。地表で震源の真上にあたる地点は震央です。","verified":false},{"id":"s4qp-b","subject":"science","unitId":"s-4-quake-place","type":"text","prompt":"地震が地下で発生した場所を何といいますか？","answers":["震源"],"answer":"震源","explanation":"震源の真上にあたる地表の地点を震央といいます。","verified":false},{"id":"s4qa-a","subject":"science","unitId":"s-4-quake-prepare","type":"choice","prompt":"地震への備えとして、家具の置き方で大切なことは？","choices":["倒れないように固定する","高い棚の上に重い物を置く","出口の前に置く"],"answer":"倒れないように固定する","explanation":"家具が倒れるとけがや避難の妨げになるため、固定し、出口をふさがないようにします。","verified":false},{"id":"s4qa-b","subject":"science","unitId":"s-4-quake-prepare","type":"text","prompt":"地震に備え、家具が倒れないようにしておくことを何といいますか？","answers":["家具の固定","固定"],"answer":"家具の固定","explanation":"家具を固定し、非常持ち出し品を準備するなど、できる備えをしておきましょう。","verified":false},{"id":"s4sf-a","subject":"science","unitId":"s-4-strata-form","type":"choice","prompt":"れきや砂、泥などが積み重なってできたものを何という？","choices":["地層","火口","震源"],"answer":"地層","explanation":"れきや砂、泥などが積み重なり、層のようになったものを地層といいます。","verified":false},{"id":"s4sf-b","subject":"science","unitId":"s-4-strata-form","type":"text","prompt":"れき・砂・泥などが積み重なってできた層を何といいますか？","answers":["地層"],"answer":"地層","explanation":"地層を調べると、その場所の大地の過去を知る手がかりになります。","verified":false},{"id":"s4sr-a","subject":"science","unitId":"s-4-strata-rock","type":"choice","prompt":"砂や泥などが積もり、長い時間をかけて固まった岩石を何という？","choices":["堆積岩","火成岩","結晶"],"answer":"堆積岩","explanation":"堆積物が押し固められてできた岩石を堆積岩といいます。","verified":false},{"id":"s4sr-b","subject":"science","unitId":"s-4-strata-rock","type":"text","prompt":"積もったれき・砂・泥などが固まってできた岩石を何といいますか？","answers":["堆積岩"],"answer":"堆積岩","explanation":"堆積岩には、粒の大きさやもとになった物質によるちがいがあります。","verified":false},{"id":"s4ss-a","subject":"science","unitId":"s-4-strata-fossil","type":"choice","prompt":"地層の中から見つかり、昔の生物のようすを伝えるものは？","choices":["化石","溶岩","火山弾"],"answer":"化石","explanation":"化石は、昔の生物のからだや生活のあとが地層に残ったものです。","verified":false},{"id":"s4ss-b","subject":"science","unitId":"s-4-strata-fossil","type":"text","prompt":"地層に残された昔の生物のからだや生活のあとを何といいますか？","answers":["化石"],"answer":"化石","explanation":"化石から、地層ができた時代の環境や生物を考えることができます。","verified":false},{"id":"s4sc-a","subject":"science","unitId":"s-4-strata-change","type":"choice","prompt":"地層が横から強く押されて曲がった構造を何という？","choices":["しゅう曲","断層","火道"],"answer":"しゅう曲","explanation":"地層が横から押されて曲がった構造を、しゅう曲といいます。","verified":false},{"id":"s4sc-b","subject":"science","unitId":"s-4-strata-change","type":"text","prompt":"地層が横から押され、曲がってできた構造を何といいますか？","answers":["しゅう曲","褶曲"],"answer":"しゅう曲","explanation":"地層に大きな力が加わると、曲がったり、ずれたりすることがあります。","verified":false},{"id":"s4sh-a","subject":"science","unitId":"s-4-strata-history","type":"choice","prompt":"地層や化石を観察すると、何をたどる手がかりになる？","choices":["その土地の大地の歴史","明日の天気","星の動きだけ"],"answer":"その土地の大地の歴史","explanation":"地層の重なりや化石を調べると、その土地で過去に起きた変化を考えられます。","verified":false},{"id":"s4sh-b","subject":"science","unitId":"s-4-strata-history","type":"text","prompt":"地層や化石を手がかりに考える、その土地の過去の変化を何といいますか？","answers":["大地の歴史","土地の歴史"],"answer":"大地の歴史","explanation":"身近な崖や地形にも、長い時間にわたる大地の変化が記録されています。","verified":false},{"id":"g-eu-1","subject":"geography","unitId":"g-europe-overview","type":"choice","prompt":"ヨーロッパの国々が互いに近い距離で暮らすため、国境を越える交流で大切なのは？","choices":["交通とお互いの理解","砂漠だけを利用すること","海岸を使わないこと"],"answer":"交通とお互いの理解","explanation":"国同士が近いヨーロッパでは、鉄道や道路、文化の交流が発展しています。","verified":false},{"id":"g-eu-2","subject":"geography","unitId":"g-europe-union","type":"text","prompt":"ヨーロッパの多くの国が協力するためにつくられた組織を何といいますか？","answers":["EU","欧州連合","ヨーロッパ連合"],"answer":"EU（欧州連合）","explanation":"EUは、加盟国が経済や生活のルールについて協力する組織です。","verified":false},{"id":"g-eu-3","subject":"geography","unitId":"g-europe-agriculture","type":"choice","prompt":"ヨーロッパ西部で温暖な気候を利用して栽培される代表的な作物は？","choices":["ぶどう","さとうきび","やしの実"],"answer":"ぶどう","explanation":"暖かく日ざしの多い地域ではぶどうなどを栽培し、ワインの原料にも使います。","verified":false},{"id":"g-eu-4","subject":"geography","unitId":"g-europe-industry","type":"text","prompt":"自動車などを部品ごとに別の国で作り、国境を越えて組み立てる生産を何といいますか？","answers":["国際分業","国境を越える工業生産","分業"],"answer":"国際分業","explanation":"得意な工程を各国が担当することで、製品を効率よく作っています。","verified":false},{"id":"g-eu-5","subject":"geography","unitId":"g-europe-sustainability","type":"choice","prompt":"持続可能な社会づくりで、資源を使うだけでなく大切にする考え方は？","choices":["3R","小麦一本","大規模な森林伐採"],"answer":"3R","explanation":"ごみを減らし、再び使える資源を大切にする考え方です。","verified":false},{"id":"g-eu-6","subject":"geography","unitId":"g-europe-russia","type":"text","prompt":"ヨーロッパとアジアにまたがり、世界でも大きな面積を持つ国は？","answers":["ロシア","ロシア連邦"],"answer":"ロシア連邦","explanation":"ロシアは広い平野と寒冷な地域を持ち、東西に長い国土があります。","verified":false},{"id":"g-af-1","subject":"geography","unitId":"g-africa-overview","type":"choice","prompt":"アフリカ大陸を横切る大きな赤道は、どのような気候帯を通りやすい？","choices":["熱帯の気候帯","極地の氷地帯","温帯ばかり"],"answer":"熱帯の気候帯","explanation":"赤道付近は高温多雨になりやすい熱帯の気候です。","verified":false},{"id":"g-hokkaido-1","subject":"geography","unitId":"g-europe-overview","type":"text","prompt":"室蘭市がある北海道の地方はどこですか？","answers":["胆振地方","胆振"],"answer":"胆振地方","explanation":"室蘭市は北海道南部の胆振地方にあります。","verified":false}]};</script>
   <script>
 "use strict";
 
@@ -225,6 +256,8 @@ let study = null;
 let selectedChoice = "";
 let answered = false;
 let lastFeedback = null;
+let dataWarnings = [];
+let noticeMessage = "";
 
 const app = document.querySelector("#app");
 
@@ -235,9 +268,15 @@ async function start() {
     } else {
       [curriculum, questions] = await Promise.all([
         loadJson("data/curriculum.json"),
-        loadJson("data/questions.json")
+        Promise.all([
+          loadJson("data/history.json"),
+          loadJson("data/science.json"),
+          loadJson("data/geography.json").catch(() => [])
+        ]).then((parts) => parts.flat())
       ]);
     }
+    dataWarnings = validateQuestionData();
+    if (!Array.isArray(questions)) questions = [];
     state = loadState();
     document.addEventListener("click", handleClick);
     document.addEventListener("change", handleChange);
@@ -271,12 +310,7 @@ async function loadJson(path) {
 }
 
 function loadState() {
-  const initial = {
-    current: { ...curriculum.initialCurrent },
-    stats: {},
-    settings: { fontSize: "18px" },
-    lastQuestion: {}
-  };
+  const initial = createInitialState();
   try {
     const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
     if (!saved || typeof saved !== "object") return initial;
@@ -284,8 +318,14 @@ function loadState() {
       const currentId = saved.current?.[subject.id];
       if (subject.units.some((unit) => unit.id === currentId)) initial.current[subject.id] = currentId;
     }
-    if (saved.stats && typeof saved.stats === "object") initial.stats = saved.stats;
-    if (saved.lastQuestion && typeof saved.lastQuestion === "object") initial.lastQuestion = saved.lastQuestion;
+    if (saved.stats && typeof saved.stats === "object" && !Array.isArray(saved.stats)) initial.stats = saved.stats;
+    if (saved.questionCycles && typeof saved.questionCycles === "object" && !Array.isArray(saved.questionCycles)) {
+      initial.questionCycles = saved.questionCycles;
+    }
+    for (const key of ["outlines","cards","customQuestions","notes","ai","testScores","grades","reviewQueue"]) {
+      if (saved[key] && typeof saved[key] === "object") initial[key] = saved[key];
+    }
+    if (typeof saved.currentEnglishUnit === "string") initial.currentEnglishUnit = saved.currentEnglishUnit;
     if (["16px", "18px", "20px", "22px"].includes(saved.settings?.fontSize)) {
       initial.settings.fontSize = saved.settings.fontSize;
     }
@@ -293,6 +333,24 @@ function loadState() {
     console.warn("保存データを読み込めなかったため、初期設定で開始します。", error);
   }
   return initial;
+}
+
+function createInitialState() {
+  return {
+    current: { ...curriculum.initialCurrent },
+    stats: {},
+    settings: { fontSize: "18px" },
+    questionCycles: {},
+    outlines: {},
+    cards: [],
+    customQuestions: [],
+    notes: {},
+    ai: { endpoint: "", requests: 0, day: "" },
+    testScores: [],
+    reviewQueue: [],
+    currentEnglishUnit: "",
+    grades: {}
+  };
 }
 
 function persist() {
@@ -314,6 +372,20 @@ function getSubject(id) {
   return curriculum.subjects.find((subject) => subject.id === id);
 }
 
+function validateQuestionData() {
+  const warnings = [];
+  if (!Array.isArray(questions)) {
+    return ["問題データが配列ではありません。data/questions.json を確認してください。"];
+  }
+  for (const question of questions) {
+    const subject = getSubject(question.subject);
+    if (!subject || !subject.units.some((unit) => unit.id === question.unitId)) {
+      warnings.push(`${question.id || "IDなし"}：参照先の単元「${question.unitId || "未設定"}」が見つかりません。`);
+    }
+  }
+  return warnings;
+}
+
 function currentIndex(subjectId) {
   const subject = getSubject(subjectId);
   return subject.units.findIndex((unit) => unit.id === state.current[subjectId]);
@@ -331,7 +403,13 @@ function modeUnits(subjectId, mode) {
 }
 
 function getStat(unitId) {
-  return state.stats[unitId] || { attempts: 0, correct: 0 };
+  const stat = state.stats[unitId];
+  if (!stat || typeof stat !== "object") return { attempts: 0, correct: 0, history: [] };
+  return {
+    attempts: Number.isFinite(stat.attempts) ? stat.attempts : 0,
+    correct: Number.isFinite(stat.correct) ? stat.correct : 0,
+    history: Array.isArray(stat.history) ? stat.history : []
+  };
 }
 
 function accuracy(unitId) {
@@ -339,20 +417,65 @@ function accuracy(unitId) {
   return stat.attempts ? Math.round((stat.correct / stat.attempts) * 100) : null;
 }
 
-function render() {
+function render(options = {}) {
+  const activeElement = document.activeElement;
+  const previousSelector = options.focusSelector || getFocusSelector(activeElement);
+  const previousTop = activeElement && activeElement !== document.body
+    ? activeElement.getBoundingClientRect().top
+    : null;
+  const scrollX = window.scrollX;
+  const scrollY = window.scrollY;
   document.documentElement.style.fontSize = state.settings.fontSize;
   document.querySelectorAll(".nav-button").forEach((button) => {
     button.classList.toggle("active", (screen === "settings" ? "settings" : "home") === button.dataset.action);
   });
   if (screen === "settings") renderSettings();
   else if (screen === "study" && study) renderStudy();
+  else if (screen === "cards") renderCards();
+  else if (screen === "creator") renderCreator();
+  else if (screen === "test") renderTest();
+  else if (screen === "records") renderRecords();
+  else if (screen === "notes") renderNotes();
+  else if (screen === "ai") renderAI();
+  else if (screen === "share") renderShare();
   else renderHome();
+  renderNotice();
+  const nextFocus = previousSelector ? app.querySelector(previousSelector) : null;
+  if (nextFocus) {
+    nextFocus.focus({ preventScroll: true });
+    if (previousTop !== null) {
+      const nextTop = nextFocus.getBoundingClientRect().top;
+      window.scrollTo(scrollX, Math.max(0, scrollY + nextTop - previousTop));
+    }
+  } else {
+    window.scrollTo(scrollX, scrollY);
+  }
+}
+
+function getFocusSelector(element) {
+  if (!element || !app.contains(element)) return null;
+  if (element.id) return `#${CSS.escape(element.id)}`;
+  const focusKey = element.dataset.focusKey;
+  return focusKey ? `[data-focus-key="${CSS.escape(focusKey)}"]` : null;
+}
+
+function renderNotice() {
+  if (!noticeMessage) return;
+  app.insertAdjacentHTML("afterbegin", `<div class="notice">${escapeHtml(noticeMessage)}<button class="text-button" type="button" data-action="dismiss-notice">閉じる</button></div>`);
 }
 
 function renderHome() {
   const subjectCards = curriculum.subjects.map((subject) => {
     const index = currentIndex(subject.id);
     const activeUnit = subject.units[index];
+    if (!activeUnit) {
+      return `<article class="subject-card" style="--subject-color:${escapeHtml(subject.color)}">
+        <div class="subject-title"><span class="subject-dot" aria-hidden="true"></span><h2>${escapeHtml(subject.name)}</h2></div>
+        <p class="unit-title">目次を登録してください</p>
+        <p class="unit-caption">設定画面で教科書の単元を入力します。</p>
+        <div class="card-footer"><button class="button outline" type="button" data-action="settings">目次を登録</button></div>
+      </article>`;
+    }
     const stats = getStat(activeUnit.id);
     const rate = accuracy(activeUnit.id);
     return `<article class="subject-card" style="--subject-color:${escapeHtml(subject.color)}">
@@ -366,20 +489,29 @@ function renderHome() {
     </article>`;
   }).join("");
 
-  const historyCurrent = getSubject("history").units[currentIndex("history")];
-  const scienceCurrent = getSubject("science").units[currentIndex("science")];
   app.innerHTML = `<section class="hero">
       <div><p class="eyebrow">中学1年生の学習</p><h1>今日の学びを、少しずつ。</h1>
       <p>復習・現在・予習を切り替えて、理解を積み重ねよう。</p></div>
       <button class="button" type="button" data-action="open-study" data-subject="history" data-mode="current">学習をはじめる</button>
     </section>
     <p class="welcome">学習データはこの端末に保存されます。ログインは必要ありません。</p>
+    ${renderDataWarnings()}
+    <nav class="tool-grid" aria-label="学習ツール">
+      <button class="tool-button" type="button" data-action="cards">覚えるカード</button>
+      <button class="tool-button" type="button" data-action="test">単元テスト</button>
+      <button class="tool-button" type="button" data-action="records">学習カルテ</button>
+      <button class="tool-button" type="button" data-action="notes">デジタルノート</button>
+      <button class="tool-button" type="button" data-action="creator">問題を作る</button>
+      <button class="tool-button" type="button" data-action="ai">AIに質問</button>
+      <button class="tool-button" type="button" data-action="share">共有・保存</button>
+    </nav>
     <div class="subject-grid">${subjectCards}</div>
     <div class="section-heading"><h2>学ぶ範囲</h2><span class="muted">目次順に自動で切り替わります</span></div>
     <section class="panel">
       ${curriculum.subjects.map((subject) => {
         const index = currentIndex(subject.id);
         const unit = subject.units[index];
+        if (!unit) return `<div class="range-row"><h3>${escapeHtml(subject.name)}</h3><p class="muted">目次を登録してください。</p></div>`;
         const completed = subject.units.slice(0, index);
         const next = subject.units[index + 1];
         return `<div class="range-row">
@@ -403,18 +535,161 @@ function renderSettings() {
           <select id="current-${subject.id}" name="current-${subject.id}">
             ${subject.units.map((unit) => `<option value="${escapeHtml(unit.id)}" ${state.current[subject.id] === unit.id ? "selected" : ""}>${escapeHtml(unit.code ? `${unit.code} ` : "")}${escapeHtml(unit.title)}</option>`).join("")}
           </select>
+          <button class="button outline" type="button" data-action="rewind-unit" data-subject="${escapeHtml(subject.id)}">この教科の現在地を1つ戻す</button>
         </div>`).join("")}
         <div class="field">
           <label for="font-size">文字の大きさ</label>
-          <select id="font-size" name="font-size">
+          <select id="font-size" name="font-size" data-focus-key="font-size">
             ${["16px", "18px", "20px", "22px"].map((size) => `<option value="${size}" ${state.settings.fontSize === size ? "selected" : ""}>${parseInt(size, 10)}px</option>`).join("")}
           </select>
           <p class="help-text">問題文は基本の文字より大きく表示します。</p>
         </div>
+        ${curriculum.subjects.filter((subject) => ["japanese","english","math"].includes(subject.id)).map((subject) => `<div class="field">
+          <label for="outline-${subject.id}">${escapeHtml(subject.name)}の教科書目次を登録（1行1単元）</label>
+          <textarea class="answer-input" id="outline-${subject.id}" name="outline-${subject.id}" rows="5" placeholder="例：第一章&#10;第1節&#10;第2節">${escapeHtml((state.outlines?.[subject.id] || "").split("||").join("\n"))}</textarea>
+          <p class="help-text">貼り付けた文章を改行ごとに単元として保存します。</p>
+        </div>`).join("")}
+        <div class="field"><label for="ai-endpoint">AIサーバーのエンドポイント（任意）</label><input class="answer-input" id="ai-endpoint" name="ai-endpoint" type="url" value="${escapeHtml(state.ai?.endpoint || "")}" placeholder="https://example.com/api/ai"><p class="help-text">APIキーはブラウザーに保存せず、サーバー側で管理します。</p></div>
+        ${state.outlines?.english ? `<div class="field"><label for="english-current">英語・Sunshine Our Project 2 の現在地</label><select id="english-current" name="english-current">${getSubject("english").units.map((unit) => `<option value="${escapeHtml(unit.id)}" ${state.currentEnglishUnit === unit.id ? "selected" : ""}>${escapeHtml(unit.title)}</option>`).join("")}</select></div>` : ""}
+        <div class="field"><label for="grade-level">学年・学習入口</label><select id="grade-level" name="grade-level">${["小学1年","小学2年","小学3年","小学4年","小学5年","小学6年","中学1年","中学2年","中学3年","高校1年","高校2年","高校3年","大学"].map((grade) => `<option value="${escapeHtml(grade)}" ${(state.grades?.level || "中学1年") === grade ? "selected" : ""}>${escapeHtml(grade)}</option>`).join("")}</select></div>
         <div class="settings-note">歴史は、いただいた目次の「いざ鎌倉」までを学習済みとして、その次の「弓馬の道」から開始します。理科は「火山の姿からわかること」が現在地です。</div>
         <button class="button primary" type="submit">設定を保存</button>
+        <button class="button outline" type="button" data-action="reset-data">学習データをリセット</button>
       </form>
+      ${renderDataWarnings()}
+      ${renderUnverifiedQuestions()}
     </section>`;
+}
+
+function renderDataWarnings() {
+  if (!dataWarnings.length) return "";
+  return `<section class="data-warning"><h2>問題データの確認が必要です</h2><ul>${dataWarnings.map((warning) => `<li>${escapeHtml(warning)}</li>`).join("")}</ul></section>`;
+}
+
+function renderUnverifiedQuestions() {
+  const unverified = questions.filter((question) => question.verified !== true);
+  const verifiedCount = questions.length - unverified.length;
+  return `<details class="verification-list">
+    <summary>確認状況：未確認 ${unverified.length}問 / 確認済み ${verifiedCount}問</summary>
+    ${unverified.length ? `<ul>${unverified.map((question) => {
+      const subject = getSubject(question.subject);
+      const unit = subject?.units.find((item) => item.id === question.unitId);
+      return `<li><strong>${escapeHtml(subject?.name || question.subject || "教科不明")}・${escapeHtml(unit?.title || question.unitId || "単元不明")}</strong>：${escapeHtml(question.prompt || question.id)}</li>`;
+    }).join("")}</ul>` : `<p>すべての問題が確認済みです。</p>`}
+  </details>`;
+}
+
+function renderShare() {
+  app.innerHTML = `<div class="breadcrumb"><button class="text-button" type="button" data-action="home">ホーム</button><span>›</span><span>共有・保存</span></div>
+  <section class="panel"><p class="eyebrow">共有</p><h1>共有・保存</h1>
+  <div class="answer-row">
+    <button class="button primary" type="button" data-action="copy-url">URLをコピー</button>
+    <button class="button outline" type="button" data-action="native-share">スマホで共有</button>
+  </div>
+  <div class="field"><label for="import-data">学習データと自作問題を読み込む</label><input class="answer-input" id="import-data" type="file" accept="application/json"></div>
+  <button class="button outline" type="button" data-action="export-data">学習データをJSONで保存</button>
+  <h2>QRコード</h2><p class="muted">このページのURLをQRコードで表示します。</p><img id="share-qr" alt="現在のページのQRコード" style="max-width:260px;width:100%;background:white;">
+  </section>`;
+  const qr = document.querySelector("#share-qr");
+  if (qr) qr.src = `https://api.qrserver.com/v1/create-qr-code/?size=260x260&data=${encodeURIComponent(location.href)}`;
+}
+
+function renderCards() {
+ const cardList = state.cards || [];
+ app.innerHTML = `<div class="breadcrumb"><button class="text-button" type="button" data-action="home">ホーム</button><span>›</span><span>覚えるカード</span></div>
+ <section class="panel"><p class="eyebrow">用語カード</p><h1>覚えるカード</h1>
+ <form class="settings-form" id="card-form">
+   <div class="field"><label for="card-term">覚えたい言葉</label><input class="answer-input" id="card-term" name="term" required></div>
+   <div class="field"><label for="card-answer">答え・意味</label><textarea class="answer-input" id="card-answer" name="answer" rows="3" required></textarea></div>
+   <button class="button primary" type="submit">カードを登録</button>
+ </form>
+ ${cardList.length ? `<div class="subject-grid">${cardList.map((card) => `<article class="subject-card"><h2>${escapeHtml(card.term)}</h2><p>${escapeHtml(card.answer)}</p><span class="pill">${card.memory || "記憶中"}</span></article>`).join("")}</div>` : `<p class="muted">まだカードがありません。</p>`}
+ </section>`;
+}
+
+function renderCreator() {
+ const subjectOptions = curriculum.subjects.map((subject) => `<option value="${escapeHtml(subject.id)}">${escapeHtml(subject.name)}</option>`).join("");
+ app.innerHTML = `<div class="breadcrumb"><button class="text-button" type="button" data-action="home">ホーム</button><span>›</span><span>問題を作る</span></div>
+ <section class="panel"><p class="eyebrow">オリジナル問題</p><h1>問題を作る</h1>
+ <form class="settings-form" id="creator-form">
+   <div class="field"><label for="creator-subject">教科</label><select id="creator-subject" name="subject">${subjectOptions}</select></div>
+   <div class="field"><label for="creator-unit">単元</label><select id="creator-unit" name="unit"></select></div>
+   <div class="field"><label for="creator-type">形式</label><select id="creator-type" name="type"><option value="choice">選択式</option><option value="text">文字入力</option><option value="essay">記述</option></select></div>
+   <div class="field"><label for="creator-prompt">問題文</label><textarea class="answer-input" id="creator-prompt" name="prompt" rows="4" required></textarea></div>
+   <div class="field"><label for="creator-answer">正解（選択式は正解の文字、記述はキーワードをカンマ区切り）</label><textarea class="answer-input" id="creator-answer" name="answer" rows="3" required></textarea></div>
+   <div class="field"><label for="creator-explanation">解説</label><textarea class="answer-input" id="creator-explanation" name="explanation" rows="3"></textarea></div>
+   <button class="button primary" type="submit">確認待ちで保存</button>
+ </form>
+ ${renderCustomQuestions()}
+ </section>`;
+ updateCreatorUnits();
+}
+
+function renderCustomQuestions() {
+ const list = state.customQuestions || [];
+ if (!list.length) return `<p class="muted">自作問題はまだありません。</p>`;
+ return `<div class="subject-grid">${list.map((question) => `<article class="subject-card"><h2>${escapeHtml(question.prompt)}</h2><p class="muted">${escapeHtml(question.subject)} · ${escapeHtml(question.type)} · ${question.verified ? "確認済み" : "確認待ち"}</p><button class="button outline" type="button" data-action="verify-custom" data-id="${escapeHtml(question.id)}">${question.verified ? "確認済みにする" : "確認済みにする"}</button> <button class="button outline" type="button" data-action="delete-custom" data-id="${escapeHtml(question.id)}">削除</button></article>`).join("")}</div>`;
+}
+
+function updateCreatorUnits() {
+ const subjectSelect = document.querySelector("#creator-subject");
+ const unitSelect = document.querySelector("#creator-unit");
+ if (!subjectSelect || !unitSelect) return;
+ const subject = getSubject(subjectSelect.value);
+ unitSelect.innerHTML = subject?.units?.length
+   ? subject.units.map((unit) => `<option value="${escapeHtml(unit.id)}">${escapeHtml(unit.title)}</option>`).join("")
+   : `<option value="">目次を登録してください</option>`;
+}
+
+function renderTest() {
+ app.innerHTML = `<div class="breadcrumb"><button class="text-button" type="button" data-action="home">ホーム</button><span>›</span><span>単元テスト</span></div>
+ <section class="panel"><p class="eyebrow">デジタルテスト</p><h1>単元テスト（10問）</h1>
+ ${curriculum.subjects.map((subject) => `<h2>${escapeHtml(subject.name)}</h2>${subject.units.length ? `<button class="button primary" type="button" data-action="start-test" data-subject="${escapeHtml(subject.id)}">テストを始める</button>` : `<p class="muted">目次を登録してください。</p>`}`).join("")}
+ ${state.testScores?.length ? `<h2>最近の結果</h2><ul>${state.testScores.slice(-10).reverse().map((score) => `<li>${escapeHtml(score.subject)}：${score.correct}/10（${new Date(score.date).toLocaleDateString("ja-JP")}）</li>`).join("")}</ul>` : ""}
+ </section>`;
+}
+
+function renderRecords() {
+ const units = [];
+ for (const subject of curriculum.subjects) for (const unit of subject.units) {
+   const stat = getStat(unit.id);
+   const rate = accuracy(unit.id);
+   units.push({ subject, unit, stat, rate });
+ }
+ app.innerHTML = `<div class="breadcrumb"><button class="text-button" type="button" data-action="home">ホーム</button><span>›</span><span>学習カルテ</span></div>
+ <section class="panel"><p class="eyebrow">学習の記録</p><h1>教科・単元別カルテ</h1>
+ ${units.length ? units.map(({subject,unit,stat,rate}) => `<article class="record-row"><span style="color:${escapeHtml(subject.color)}">●</span><strong>${escapeHtml(subject.name)}・${escapeHtml(unit.title)}</strong><span>${rate === null ? "未回答" : `${rate}%`}</span><span class="pill">${rate !== null && rate < 80 ? "苦手" : stat.attempts ? "記憶中" : "未学習"}</span></article>`).join("") : `<p class="muted">目次を登録すると記録が表示されます。</p>`}
+ <button class="button outline" type="button" data-action="export-results">正答率をテキストで保存</button>
+ </section>`;
+}
+
+function renderNotes() {
+ app.innerHTML = `<div class="breadcrumb"><button class="text-button" type="button" data-action="home">ホーム</button><span>›</span><span>デジタルノート</span></div>
+ <section class="panel"><p class="eyebrow">単元ノート</p><h1>デジタルノート</h1>
+ <form class="settings-form" id="note-form">
+   <div class="field"><label for="note-unit">単元</label><select id="note-unit" name="unit">${curriculum.subjects.flatMap((subject) => subject.units.map((unit) => `<option value="${escapeHtml(unit.id)}">${escapeHtml(subject.name)}・${escapeHtml(unit.title)}</option>`)).join("")}</select></div>
+   <div class="field"><label for="note-text">文字メモ</label><textarea class="answer-input" id="note-text" name="text" rows="8"></textarea></div>
+   <button class="button primary" type="submit">ノートを保存</button>
+ </form></section>`;
+ const unitSelect = document.querySelector("#note-unit");
+ const text = document.querySelector("#note-text");
+ if (unitSelect && text) {
+   text.value = state.notes?.[unitSelect.value] || "";
+   unitSelect.addEventListener("change", () => { text.value = state.notes?.[unitSelect.value] || ""; });
+ }
+}
+
+function renderAI() {
+ const disabled = !state.ai?.endpoint;
+ app.innerHTML = `<div class="breadcrumb"><button class="text-button" type="button" data-action="home">ホーム</button><span>›</span><span>AI</span></div>
+ <section class="panel"><p class="eyebrow">AI学習サポート</p><h1>AIに質問</h1>
+ ${disabled ? `<div class="data-warning"><strong>AI機能は無効です。</strong><p>安全のためAPIキーをブラウザーに保存しません。サーバー側のAIエンドポイントを設定すると利用できます。設定画面にエンドポイント欄があります。</p></div>` : ""}
+ <form class="settings-form" id="ai-form">
+   <div class="field"><label for="ai-question">分からないこと</label><textarea class="answer-input" id="ai-question" name="question" rows="5" ${disabled ? "disabled" : ""}></textarea></div>
+   <button class="button primary" type="submit" ${disabled ? "disabled" : ""}>質問する</button>
+   <button class="button outline" type="button" data-action="ai-hint" ${disabled ? "disabled" : ""}>ヒントモード</button>
+   <button class="button outline" type="button" data-action="ai-svg">簡単な解説図を作る（SVG・確認後保存）</button>
+ </form></section>`;
 }
 
 function renderStudy() {
@@ -423,27 +698,30 @@ function renderStudy() {
   const units = modeUnits(subject.id, study.mode);
   const count = units.length;
   const currentQuestion = study.question;
+  const questionUnit = currentQuestion
+    ? subject.units.find((unit) => unit.id === currentQuestion.unitId)
+    : activeUnit;
   const modeLabel = MODES.find((mode) => mode.id === study.mode).label;
   const options = currentQuestion?.type === "choice"
-    ? `<div class="option-list">${currentQuestion.choices.map((choice, index) => `<button class="option ${selectedChoice === choice ? "selected" : ""}" type="button" data-action="choose" data-choice="${escapeHtml(choice)}" ${answered ? "disabled" : ""}><span class="option-letter">${String.fromCharCode(65 + index)}</span><span>${escapeHtml(choice)}</span></button>`).join("")}</div>`
+    ? `<div class="option-list">${currentQuestion.choices.map((choice, index) => `<button class="option ${selectedChoice === choice ? "selected" : ""}" type="button" data-action="choose" data-choice="${escapeHtml(choice)}" data-focus-key="option-${index}" ${answered ? "disabled" : ""}><span class="option-letter">${String.fromCharCode(65 + index)}</span><span>${escapeHtml(choice)}</span></button>`).join("")}</div>`
     : `<form class="answer-row" id="answer-form"><label class="muted" for="answer-input">答えを入力してください</label><input class="answer-input" id="answer-input" name="answer" autocomplete="off" ${answered ? "disabled" : ""} placeholder="ここに入力"><button class="button primary" type="submit" data-action="submit-answer" ${answered ? "disabled" : ""}>答え合わせ</button></form>`;
 
   app.innerHTML = `<div class="breadcrumb"><button class="text-button" type="button" data-action="home">ホーム</button><span>›</span><span>${escapeHtml(subject.name)}</span><span>›</span><span>${modeLabel}</span></div>
-    <div class="section-heading"><div><p class="eyebrow">${escapeHtml(subject.name)}</p><h1>${escapeHtml(activeUnit.title)}</h1></div>
+    <div class="section-heading"><div><p class="eyebrow">${escapeHtml(subject.name)} · ${modeLabel}</p><h1>${escapeHtml(questionUnit?.title || activeUnit.title)}</h1></div>
       <button class="button outline" type="button" data-action="home">学習をやめる</button>
     </div>
     <div class="mode-tabs" role="tablist" aria-label="学習範囲">
       ${MODES.map((mode) => `<button class="mode-tab ${study.mode === mode.id ? "selected" : ""}" type="button" role="tab" aria-selected="${study.mode === mode.id}" data-action="change-mode" data-mode="${mode.id}">${mode.label}<span class="count">${modeUnits(subject.id, mode.id).length}</span></button>`).join("")}
     </div>
     ${currentQuestion ? `<section class="question-card" style="--subject-color:${escapeHtml(subject.color)}">
-      <div class="question-head"><span class="pill">${modeLabel} · ${escapeHtml(currentQuestion.type === "choice" ? "選択問題" : "文字入力")}</span><span class="muted">${escapeHtml(currentQuestion.unitTitle || activeUnit.title)}</span></div>
+      <div class="question-head"><span class="pill">${modeLabel} · ${escapeHtml(currentQuestion.type === "choice" ? "選択問題" : "文字入力")}</span><span class="muted">${escapeHtml(currentQuestion.unitTitle || questionUnit?.title || activeUnit.title)}</span></div>
       <p class="question-prompt">${escapeHtml(currentQuestion.prompt)}</p>
       ${options}
       ${currentQuestion.type === "choice" && !answered ? `<div class="answer-row"><button class="button primary" type="button" data-action="submit-answer" ${selectedChoice ? "" : "disabled"}>答え合わせ</button></div>` : ""}
-      ${answered && lastFeedback ? `<div class="feedback ${lastFeedback.correct ? "correct" : "incorrect"}" role="status">
+      ${answered && lastFeedback ? `<div class="feedback ${lastFeedback.correct ? "correct" : "incorrect"}" aria-live="polite">
         <strong>${lastFeedback.correct ? "正解！" : `おしい！正解は「${escapeHtml(lastFeedback.answer)}」`}</strong>
         <p>${escapeHtml(currentQuestion.explanation)}</p>
-        ${lastFeedback.advanced ? `<p class="explanation">正答率が80%以上になったので、現在の単元を「${escapeHtml(lastFeedback.nextTitle)}」に進めました。</p>` : ""}
+        ${lastFeedback.advanced ? `<p class="explanation">この単元の異なる問題を5問以上解き、直近の正答率が80%以上になったので、「${escapeHtml(lastFeedback.nextTitle)}」に進みました。</p>` : ""}
       </div><div class="card-footer"><span class="muted">${getStat(currentQuestion.unitId).attempts}問回答・正答率 ${accuracy(currentQuestion.unitId)}%</span><button class="button primary" type="button" data-action="next-question">次の問題</button></div>` : ""}
     </section>` : `<section class="empty-state"><h2>${modeLabel}の問題はありません</h2><p>設定で現在地を変更するか、別の学習範囲を選んでください。</p></section>`}
     <section class="panel" style="margin-top:20px">
@@ -456,14 +734,33 @@ function renderStudy() {
 function chooseQuestion(subjectId, mode) {
   const subject = getSubject(subjectId);
   const allowedIds = new Set(modeUnits(subjectId, mode).map((unit) => unit.id));
-  const available = questions.filter((question) => question.subject === subjectId && allowedIds.has(question.unitId));
+  const builtIn = questions.filter((question) => question.subject === subjectId && allowedIds.has(question.unitId));
+  const custom = (state.customQuestions || []).filter((question) => question.verified && question.subject === subjectId && allowedIds.has(question.unitId));
+  const available = [...builtIn, ...custom];
   if (!available.length) return null;
-  const lastId = state.lastQuestion[`${subjectId}-${mode}`];
-  const alternatives = available.filter((question) => question.id !== lastId);
-  const pool = alternatives.length ? alternatives : available;
-  const q = pool[Math.floor(Math.random() * pool.length)];
+  const key = `${subjectId}-${mode}`;
+  const poolKey = JSON.stringify(available.map((question) => question.id).sort());
+  let cycle = state.questionCycles[key];
+  if (!cycle || cycle.poolKey !== poolKey || !Array.isArray(cycle.remaining)) {
+    cycle = { poolKey, remaining: shuffle(available.map((question) => question.id)) };
+  } else if (cycle.remaining.length === 0) {
+    cycle.remaining = shuffle(available.map((question) => question.id));
+  }
+  const nextId = cycle.remaining.shift();
+  state.questionCycles[key] = cycle;
+  const original = available.find((question) => question.id === nextId);
+  const q = original.type === "choice" ? { ...original, choices: shuffle(original.choices) } : original;
   const unit = subject.units.find((item) => item.id === q.unitId);
   return { ...q, unitTitle: unit.title };
+}
+
+function shuffle(items) {
+  const result = [...items];
+  for (let index = result.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1));
+    [result[index], result[swapIndex]] = [result[swapIndex], result[index]];
+  }
+  return result;
 }
 
 function openStudy(subjectId, mode) {
@@ -471,10 +768,9 @@ function openStudy(subjectId, mode) {
   selectedChoice = "";
   answered = false;
   lastFeedback = null;
-  if (study.question) state.lastQuestion[`${subjectId}-${mode}`] = study.question.id;
   persist();
   screen = "study";
-  render();
+  render({ focusSelector: getNextQuestionFocusSelector() });
 }
 
 function advanceUnit(subjectId) {
@@ -488,16 +784,30 @@ function advanceUnit(subjectId) {
 function recordAnswer(question, answer) {
   const correct = question.type === "choice"
     ? answer === question.answer
-    : question.answers.some((accepted) => normalize(answer) === normalize(accepted));
+    : question.answers.some((accepted) => {
+      const normalizedAccepted = normalize(accepted);
+      return normalizedAccepted && normalize(answer).includes(normalizedAccepted);
+    });
   const stat = getStat(question.unitId);
   stat.attempts += 1;
   if (correct) stat.correct += 1;
+  stat.history.push({ questionId: question.id, correct });
+  if (!correct) {
+    state.reviewQueue = state.reviewQueue || [];
+    for (const days of [1, 3, 7]) {
+      const due = new Date();
+      due.setDate(due.getDate() + days);
+      state.reviewQueue.push({ questionId: question.id, subject: question.subject, due: due.toISOString().slice(0, 10), completed:false });
+    }
+  }
   state.stats[question.unitId] = stat;
   let advanced = false;
   let nextTitle = "";
-  const minimumAttempts = Math.min(3, questions.filter((item) => item.unitId === question.unitId).length);
-  if (correct && question.unitId === state.current[question.subject] &&
-      stat.attempts >= minimumAttempts && stat.correct / stat.attempts >= 0.8) {
+  const distinctQuestions = new Set(stat.history.map((attempt) => attempt.questionId));
+  const recentAttempts = stat.history.slice(-10);
+  const recentAccuracy = recentAttempts.filter((attempt) => attempt.correct).length / recentAttempts.length;
+  if (question.unitId === state.current[question.subject] &&
+      distinctQuestions.size >= 5 && recentAccuracy >= 0.8) {
     const nextUnit = advanceUnit(question.subject);
     if (nextUnit) {
       advanced = true;
@@ -507,21 +817,33 @@ function recordAnswer(question, answer) {
   lastFeedback = { correct, answer: question.answer, advanced, nextTitle };
   answered = true;
   persist();
-  render();
+  render({ focusSelector: '[data-action="next-question"]' });
 }
 
 function normalize(value) {
-  return String(value).trim().replace(/\s+/g, "").toLowerCase().replace(/[。．.!！?？]/g, "");
+  return String(value)
+    .normalize("NFKC")
+    .toLowerCase()
+    .replace(/[ァ-ヶ]/g, (character) => String.fromCharCode(character.charCodeAt(0) - 0x60))
+    .replace(/[\p{P}\p{Z}\s]/gu, "");
 }
 
 function showNotice(message) {
-  window.alert(message);
+  noticeMessage = message;
+  if (state) render();
+}
+
+function getNextQuestionFocusSelector() {
+  if (study?.question?.type === "text") return "#answer-input";
+  return '[data-focus-key="option-0"]';
 }
 
 function handleClick(event) {
   const button = event.target.closest("[data-action]");
   if (!button) return;
   const action = button.dataset.action;
+  if (button instanceof HTMLAnchorElement) event.preventDefault();
+  if (action === "submit-answer" && button.closest("form")) event.preventDefault();
   if (action === "home") {
     screen = "home";
     study = null;
@@ -529,6 +851,20 @@ function handleClick(event) {
   } else if (action === "settings") {
     screen = "settings";
     render();
+  } else if (action === "cards") {
+    screen = "cards"; render();
+  } else if (action === "creator") {
+    screen = "creator"; render();
+  } else if (action === "test") {
+    screen = "test"; render();
+  } else if (action === "records") {
+    screen = "records"; render();
+  } else if (action === "notes") {
+    screen = "notes"; render();
+  } else if (action === "ai") {
+    screen = "ai"; render();
+  } else if (action === "share") {
+    screen = "share"; render();
   } else if (action === "open-study") {
     openStudy(button.dataset.subject, button.dataset.mode);
   } else if (action === "change-mode") {
@@ -545,13 +881,92 @@ function handleClick(event) {
       else input?.focus();
     }
   } else if (action === "next-question") {
+    if (study.test) {
+      study.testIndex = (study.testIndex || 0) + 1;
+      if (lastFeedback?.correct) study.testCorrect = (study.testCorrect || 0) + 1;
+      if (study.testIndex >= 10) {
+        state.testScores.push({
+          subject: getSubject(study.subjectId).name,
+          correct: (study.testCorrect || 0) + (lastFeedback?.correct ? 1 : 0),
+          date: new Date().toISOString()
+        });
+        persist();
+        noticeMessage = `テスト終了：${state.testScores[state.testScores.length-1].correct}問正解です。`;
+        screen = "test"; study = null; render(); return;
+      }
+    }
     study.question = chooseQuestion(study.subjectId, study.mode);
-    if (study.question) state.lastQuestion[`${study.subjectId}-${study.mode}`] = study.question.id;
     selectedChoice = "";
     answered = false;
     lastFeedback = null;
     persist();
+    render({ focusSelector: getNextQuestionFocusSelector() });
+  } else if (action === "rewind-unit") {
+    const subject = getSubject(button.dataset.subject);
+    const index = currentIndex(subject.id);
+    if (index > 0) {
+      state.current[subject.id] = subject.units[index - 1].id;
+      persist();
+      noticeMessage = `${subject.name}の現在地を「${subject.units[index - 1].title}」に戻しました。`;
+      render();
+    } else {
+      showNotice(`${subject.name}は最初の単元です。`);
+    }
+  } else if (action === "reset-data") {
+    if (window.confirm("学習の進み具合・正答記録・設定をリセットします。この操作は取り消せません。問題データは消えません。")) {
+      try {
+        localStorage.removeItem(STORAGE_KEY);
+        state = createInitialState();
+        persist();
+        noticeMessage = "学習データをリセットしました。";
+        render();
+      } catch (error) {
+        console.error("学習データをリセットできませんでした。", error);
+        showNotice("学習データをリセットできませんでした。ブラウザの保存設定を確認してください。");
+      }
+    }
+  } else if (action === "dismiss-notice") {
+    noticeMessage = "";
     render();
+  } else if (action === "verify-custom") {
+    const question = state.customQuestions.find((item) => item.id === button.dataset.id);
+    if (question) { question.verified = true; persist(); noticeMessage = "問題を確認済みにしました。"; render(); }
+  } else if (action === "delete-custom") {
+    state.customQuestions = state.customQuestions.filter((item) => item.id !== button.dataset.id);
+    persist(); noticeMessage = "自作問題を削除しました。"; render();
+  } else if (action === "export-results") {
+    const rows = curriculum.subjects.flatMap((subject) => subject.units.map((unit) => {
+      const rate = accuracy(unit.id);
+      return `${subject.name}・${unit.title}：${rate === null ? "未回答" : `${rate}%`}`;
+    }));
+    const blob = new Blob(["まなび航路 学習カルテ\n" + rows.join("\n")], { type:"text/plain;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url; link.download = "manabi-record.txt"; link.click(); URL.revokeObjectURL(url);
+  } else if (action === "copy-url") {
+    navigator.clipboard?.writeText(location.href).then(() => showNotice("URLをコピーしました。")).catch(() => showNotice("URLをコピーできませんでした。"));
+  } else if (action === "native-share") {
+    if (navigator.share) navigator.share({ title:"まなび航路", url:location.href }).catch(() => {});
+    else showNotice("このブラウザーは共有メニューに対応していません。URLをコピーしてください。");
+  } else if (action === "ai-hint") {
+    showNotice("ヒント：答えを言わず、まず問題文のキーワードを確認しましょう。");
+  } else if (action === "ai-svg") {
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220"><rect width="400" height="220" rx="18" fill="#eef5ff"/><circle cx="200" cy="95" r="54" fill="#ffcc66"/><path d="M145 150h110l35 45H110z" fill="#7a5b3a"/><text x="200" y="205" text-anchor="middle" font-size="20" fill="#17243a">火山の形（AI作成・要確認）</text></svg>`;
+    state.aiPreview = svg; persist();
+    app.insertAdjacentHTML("beforeend", `<div class="panel"><h2>AI作成SVG（確認待ち）</h2>${svg}<p class="muted">確認後に問題へ添付できます。</p></div>`);
+  } else if (action === "export-data") {
+    const blob = new Blob([JSON.stringify({ state, customQuestions: state.customQuestions }, null, 2)], {type:"application/json"});
+    const url = URL.createObjectURL(blob); const link=document.createElement("a");
+    link.href=url; link.download="manabi-data.json"; link.click(); URL.revokeObjectURL(url);
+  } else if (action === "start-test") {
+    const subject = getSubject(button.dataset.subject);
+    const unit = subject.units[0];
+    if (!unit) showNotice("目次が登録されていません。");
+    else {
+      study = { subjectId: subject.id, mode:"current", question:null, test:true, testIndex:0, testCorrect:0 };
+      study.question = chooseQuestion(subject.id, "current");
+      screen="study"; answered=false; selectedChoice=""; render();
+    }
   } else if (action === "complete-unit") {
     const next = advanceUnit(study.subjectId);
     if (next) {
@@ -565,11 +980,85 @@ function handleChange(event) {
   if (event.target.name === "font-size") {
     state.settings.fontSize = event.target.value;
     persist();
-    render();
+    document.documentElement.style.fontSize = state.settings.fontSize;
+  }
+  if (event.target.id === "creator-subject") updateCreatorUnits();
+  if (event.target.id === "import-data" && event.target.files?.[0]) {
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const imported = JSON.parse(String(reader.result));
+        if (imported.state) {
+          state = { ...createInitialState(), ...imported.state };
+          if (imported.customQuestions) state.customQuestions = imported.customQuestions;
+          persist(); noticeMessage = "学習データを読み込みました。"; render();
+        } else showNotice("読み込める学習データ形式ではありません。");
+      } catch (error) { showNotice("JSONの読み込みに失敗しました。"); }
+    };
+    reader.readAsText(event.target.files[0]);
   }
 }
 
 function handleSubmit(event) {
+  if (event.target.id === "card-form") {
+    event.preventDefault();
+    const term = event.target.elements.term.value.trim();
+    const answer = event.target.elements.answer.value.trim();
+    if (!term || !answer) return;
+    state.cards.push({ id: `card-${Date.now()}`, term, answer, memory: "記憶中" });
+    persist();
+    noticeMessage = "覚えるカードを登録しました。";
+    render();
+    return;
+  }
+  if (event.target.id === "creator-form") {
+    event.preventDefault();
+    const subject = event.target.elements.subject.value;
+    const unit = event.target.elements.unit.value;
+    const type = event.target.elements.type.value;
+    const prompt = event.target.elements.prompt.value.trim();
+    const answer = event.target.elements.answer.value.trim();
+    if (!unit || !prompt || !answer) { showNotice("教科・単元・問題文・正解を入力してください。"); return; }
+    const formData = new FormData(event.target);
+    state.customQuestions.push({
+      id: `custom-${Date.now()}`, subject, unitId: unit, type,
+      prompt, answer: type === "choice" ? answer : undefined,
+      answers: type === "text" ? [answer] : undefined,
+      keywords: type === "essay" ? answer.split(/[,、]/).map((value) => value.trim()).filter(Boolean) : undefined,
+      explanation: formData.get("explanation") || "", verified: false
+    });
+    persist();
+    noticeMessage = "問題を確認待ちで保存しました。設定画面で確認済みにできます。";
+    render();
+    return;
+  }
+  if (event.target.id === "note-form") {
+    event.preventDefault();
+    state.notes = state.notes || {};
+    state.notes[event.target.elements.unit.value] = event.target.elements.text.value;
+    persist();
+    noticeMessage = "ノートを保存しました。";
+    render();
+    return;
+  }
+  if (event.target.id === "ai-form") {
+    event.preventDefault();
+    const question = event.target.elements.question.value.trim();
+    if (!question) return;
+    const today = new Date().toISOString().slice(0,10);
+    if (state.ai.day !== today) { state.ai.day=today; state.ai.requests=0; }
+    if (state.ai.requests >= 20) { showNotice("1日のAI利用上限（20回）に達しました。明日また利用できます。"); return; }
+    state.ai.requests += 1; persist();
+    fetch(state.ai.endpoint, {
+      method:"POST", headers:{ "Content-Type":"application/json" },
+      body:JSON.stringify({ question, grade:"中学1年", scope:"現在の学習範囲" })
+    }).then(async (response) => {
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const data = await response.json();
+      app.insertAdjacentHTML("beforeend", `<div class="feedback"><strong>AIの回答</strong><p>${escapeHtml(data.answer || "分からない")}</p></div>`);
+    }).catch(() => showNotice("AIサーバーに接続できませんでした。学習機能は続けて使えます。"));
+    return;
+  }
   if (event.target.id === "answer-form") {
     event.preventDefault();
     if (!answered && study?.question?.type === "text") {
@@ -584,6 +1073,27 @@ function handleSubmit(event) {
   for (const subject of curriculum.subjects) {
     const selected = event.target.elements[`current-${subject.id}`].value;
     if (subject.units.some((unit) => unit.id === selected)) state.current[subject.id] = selected;
+  }
+  for (const subjectId of ["japanese","english","math"]) {
+    const field = event.target.elements[`outline-${subjectId}`];
+    if (!field) continue;
+    const titles = field.value.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
+    state.outlines[subjectId] = titles.join("||");
+    const subject = getSubject(subjectId);
+    subject.units = titles.map((title, index) => ({
+      id: `${subjectId}-outline-${index + 1}`,
+      title
+    }));
+    if (titles.length && !state.current[subjectId]) state.current[subjectId] = subject.units[0].id;
+  }
+  if (event.target.elements["english-current"]) state.currentEnglishUnit = event.target.elements["english-current"].value;
+  if (event.target.elements["grade-level"]) {
+    state.grades = state.grades || {};
+    state.grades.level = event.target.elements["grade-level"].value;
+  }
+  if (event.target.elements["ai-endpoint"]) {
+    state.ai = state.ai || {};
+    state.ai.endpoint = event.target.elements["ai-endpoint"].value.trim();
   }
   state.settings.fontSize = event.target.elements["font-size"].value;
   persist();

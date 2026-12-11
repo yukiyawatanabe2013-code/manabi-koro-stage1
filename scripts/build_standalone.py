@@ -4,7 +4,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 curriculum = json.loads((ROOT / "data/curriculum.json").read_text(encoding="utf-8"))
-questions = json.loads((ROOT / "data/questions.json").read_text(encoding="utf-8"))
+subject_files = ("history.json", "science.json", "geography.json")
+questions = []
+for name in subject_files:
+    path = ROOT / "data" / name
+    if path.exists():
+        questions.extend(json.loads(path.read_text(encoding="utf-8")))
 data = json.dumps(
     {"curriculum": curriculum, "questions": questions},
     ensure_ascii=False,
@@ -32,10 +37,12 @@ html = f"""<!doctype html>
     </a>
     <nav class="header-nav" aria-label="メインメニュー">
       <button class="nav-button active" type="button" data-action="home">ホーム</button>
+      <button class="nav-button" type="button" data-action="cards">カード</button>
+      <button class="nav-button" type="button" data-action="creator">問題を作る</button>
       <button class="nav-button" type="button" data-action="settings">設定</button>
     </nav>
   </header>
-  <main id="app" class="page-shell" aria-live="polite">
+  <main id="app" class="page-shell">
     <p class="loading">学習データを読み込んでいます…</p>
   </main>
   <footer class="site-footer">学習の記録はこのブラウザに保存されます。</footer>

@@ -5,20 +5,76 @@
       "name": "社会・歴史",
       "color": "#9b5bca",
       "units": [
-        {"id":"h-2-4-15","title":"「以呂波」から「いろは」へ","code":"2-4 15"},
-        {"id":"h-3-1-1","title":"武士の登場","code":"3-1 1"},
-        {"id":"h-3-1-2","title":"貴族から武士へ","code":"3-1 2"},
-        {"id":"h-3-1-3","title":"いざ鎌倉","code":"3-1 3"},
-        {"id":"h-3-1-4","title":"弓馬の道","code":"3-1 4"},
-        {"id":"h-3-1-5","title":"祇園精舎の鐘の声","code":"3-1 5"},
-        {"id":"h-3-2-6","title":"大陸をまたぐモンゴル帝国","code":"3-2 6"},
-        {"id":"h-3-2-7","title":"海から押し寄せる元軍","code":"3-2 7"},
-        {"id":"h-3-2-8","title":"このごろ都にはやるもの","code":"3-2 8"},
-        {"id":"h-3-2-9","title":"行き交う海賊船と貿易船","code":"3-2 9"},
-        {"id":"h-3-2-10","title":"北と南で開かれた交易","code":"3-2 10"},
-        {"id":"h-3-3-11","title":"団結する村、にぎわう町","code":"3-3 11"},
-        {"id":"h-3-3-12","title":"下剋上の世へ","code":"3-3 12"},
-        {"id":"h-3-3-13","title":"今につながる文化の芽生え","code":"3-3 13"}
+        {
+          "id": "h-2-4-15",
+          "title": "「以呂波」から「いろは」へ",
+          "code": "2-4 15"
+        },
+        {
+          "id": "h-3-1-1",
+          "title": "武士の登場",
+          "code": "3-1 1"
+        },
+        {
+          "id": "h-3-1-2",
+          "title": "貴族から武士へ",
+          "code": "3-1 2"
+        },
+        {
+          "id": "h-3-1-3",
+          "title": "いざ鎌倉",
+          "code": "3-1 3"
+        },
+        {
+          "id": "h-3-1-4",
+          "title": "弓馬の道",
+          "code": "3-1 4"
+        },
+        {
+          "id": "h-3-1-5",
+          "title": "祇園精舎の鐘の声",
+          "code": "3-1 5"
+        },
+        {
+          "id": "h-3-2-6",
+          "title": "大陸をまたぐモンゴル帝国",
+          "code": "3-2 6"
+        },
+        {
+          "id": "h-3-2-7",
+          "title": "海から押し寄せる元軍",
+          "code": "3-2 7"
+        },
+        {
+          "id": "h-3-2-8",
+          "title": "このごろ都にはやるもの",
+          "code": "3-2 8"
+        },
+        {
+          "id": "h-3-2-9",
+          "title": "行き交う海賊船と貿易船",
+          "code": "3-2 9"
+        },
+        {
+          "id": "h-3-2-10",
+          "title": "北と南で開かれた交易",
+          "code": "3-2 10"
+        },
+        {
+          "id": "h-3-3-11",
+          "title": "団結する村、にぎわう町",
+          "code": "3-3 11"
+        },
+        {
+          "id": "h-3-3-12",
+          "title": "下剋上の世へ",
+          "code": "3-3 12"
+        },
+        {
+          "id": "h-3-3-13",
+          "title": "今につながる文化の芽生え",
+          "code": "3-3 13"
+        }
       ]
     },
     {
@@ -26,27 +82,152 @@
       "name": "理科",
       "color": "#258b72",
       "units": [
-        {"id":"s-3-force-daily","title":"日常生活のなかの力","chapter":"単元3・力の世界"},
-        {"id":"s-3-force-measure","title":"力のはかり方","chapter":"単元3・力の世界"},
-        {"id":"s-3-force-show","title":"力の表し方","chapter":"単元3・力の世界"},
-        {"id":"s-3-force-balance","title":"力のつり合い","chapter":"単元3・力の世界"},
-        {"id":"s-4-volcano-shape","title":"火山の姿からわかること","chapter":"単元4・第1章 火をふく大地"},
-        {"id":"s-4-volcano-eruption","title":"火山の噴火によってふき出される物","chapter":"単元4・第1章 火をふく大地"},
-        {"id":"s-4-volcano-rock","title":"火山の活動と火成岩","chapter":"単元4・第1章 火をふく大地"},
-        {"id":"s-4-volcano-life","title":"火山とともにくらす","chapter":"単元4・第1章 火をふく大地"},
-        {"id":"s-4-quake-wave","title":"地震のゆれの伝わり方","chapter":"単元4・第2章 動き続ける大地"},
-        {"id":"s-4-quake-place","title":"地震が起こるところ","chapter":"単元4・第2章 動き続ける大地"},
-        {"id":"s-4-quake-prepare","title":"地震に備えるために","chapter":"単元4・第2章 動き続ける大地"},
-        {"id":"s-4-strata-form","title":"地層のなり立ち","chapter":"単元4・第3章 地層から読みとる大地の変化"},
-        {"id":"s-4-strata-rock","title":"堆積岩","chapter":"単元4・第3章 地層から読みとる大地の変化"},
-        {"id":"s-4-strata-fossil","title":"地層や化石からわかること","chapter":"単元4・第3章 地層から読みとる大地の変化"},
-        {"id":"s-4-strata-change","title":"大地の変動","chapter":"単元4・第3章 地層から読みとる大地の変化"},
-        {"id":"s-4-strata-history","title":"身近な大地の歴史","chapter":"単元4・第3章 地層から読みとる大地の変化"}
+        {
+          "id": "s-3-force-daily",
+          "title": "日常生活のなかの力",
+          "chapter": "単元3・力の世界"
+        },
+        {
+          "id": "s-3-force-measure",
+          "title": "力のはかり方",
+          "chapter": "単元3・力の世界"
+        },
+        {
+          "id": "s-3-force-show",
+          "title": "力の表し方",
+          "chapter": "単元3・力の世界"
+        },
+        {
+          "id": "s-3-force-balance",
+          "title": "力のつり合い",
+          "chapter": "単元3・力の世界"
+        },
+        {
+          "id": "s-4-volcano-shape",
+          "title": "火山の姿からわかること",
+          "chapter": "単元4・第1章 火をふく大地"
+        },
+        {
+          "id": "s-4-volcano-eruption",
+          "title": "火山の噴火によってふき出される物",
+          "chapter": "単元4・第1章 火をふく大地"
+        },
+        {
+          "id": "s-4-volcano-rock",
+          "title": "火山の活動と火成岩",
+          "chapter": "単元4・第1章 火をふく大地"
+        },
+        {
+          "id": "s-4-volcano-life",
+          "title": "火山とともにくらす",
+          "chapter": "単元4・第1章 火をふく大地"
+        },
+        {
+          "id": "s-4-quake-wave",
+          "title": "地震のゆれの伝わり方",
+          "chapter": "単元4・第2章 動き続ける大地"
+        },
+        {
+          "id": "s-4-quake-place",
+          "title": "地震が起こるところ",
+          "chapter": "単元4・第2章 動き続ける大地"
+        },
+        {
+          "id": "s-4-quake-prepare",
+          "title": "地震に備えるために",
+          "chapter": "単元4・第2章 動き続ける大地"
+        },
+        {
+          "id": "s-4-strata-form",
+          "title": "地層のなり立ち",
+          "chapter": "単元4・第3章 地層から読みとる大地の変化"
+        },
+        {
+          "id": "s-4-strata-rock",
+          "title": "堆積岩",
+          "chapter": "単元4・第3章 地層から読みとる大地の変化"
+        },
+        {
+          "id": "s-4-strata-fossil",
+          "title": "地層や化石からわかること",
+          "chapter": "単元4・第3章 地層から読みとる大地の変化"
+        },
+        {
+          "id": "s-4-strata-change",
+          "title": "大地の変動",
+          "chapter": "単元4・第3章 地層から読みとる大地の変化"
+        },
+        {
+          "id": "s-4-strata-history",
+          "title": "身近な大地の歴史",
+          "chapter": "単元4・第3章 地層から読みとる大地の変化"
+        }
       ]
+    },
+    {
+      "id": "geography",
+      "name": "社会・地理",
+      "color": "#3188a8",
+      "units": [
+        {
+          "id": "g-europe-overview",
+          "title": "ヨーロッパをながめて",
+          "chapter": "ヨーロッパ州"
+        },
+        {
+          "id": "g-europe-union",
+          "title": "ヨーロッパの統合とその課題",
+          "chapter": "ヨーロッパ州"
+        },
+        {
+          "id": "g-europe-agriculture",
+          "title": "ヨーロッパの農業のいま",
+          "chapter": "ヨーロッパ州"
+        },
+        {
+          "id": "g-europe-industry",
+          "title": "国境を越える工業生産",
+          "chapter": "ヨーロッパ州"
+        },
+        {
+          "id": "g-europe-sustainability",
+          "title": "持続可能な社会づくり",
+          "chapter": "ヨーロッパ州"
+        },
+        {
+          "id": "g-europe-russia",
+          "title": "広い国土をもつロシア連邦",
+          "chapter": "ヨーロッパ州"
+        },
+        {
+          "id": "g-africa-overview",
+          "title": "アフリカをながめて",
+          "chapter": "アフリカ州"
+        }
+      ]
+    },
+    {
+      "id": "japanese",
+      "name": "国語",
+      "color": "#c46a45",
+      "units": []
+    },
+    {
+      "id": "english",
+      "name": "英語",
+      "color": "#4a72c4",
+      "units": []
+    },
+    {
+      "id": "math",
+      "name": "数学",
+      "color": "#c84b64",
+      "units": []
     }
   ],
   "initialCurrent": {
     "history": "h-3-1-4",
-    "science": "s-4-volcano-shape"
+    "science": "s-4-volcano-shape",
+    "geography": "g-europe-russia"
   }
 }

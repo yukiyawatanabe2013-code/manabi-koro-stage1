@@ -1,0 +1,457 @@
+[
+  {
+    "id": "s3d-a",
+    "subject": "science",
+    "unitId": "s-3-force-daily",
+    "type": "choice",
+    "prompt": "床の上の箱を押して動かすとき、箱に加えているものは？",
+    "choices": [
+      "力",
+      "温度",
+      "光"
+    ],
+    "answer": "力",
+    "explanation": "物を押したり引いたりして動かすはたらきを、力といいます。",
+    "verified": false
+  },
+  {
+    "id": "s3d-b",
+    "subject": "science",
+    "unitId": "s-3-force-daily",
+    "type": "text",
+    "prompt": "物を押したり引いたりして、動きや形を変えるはたらきを何といいますか？",
+    "answers": [
+      "力"
+    ],
+    "answer": "力",
+    "explanation": "力がはたらくと、物の動きが変わったり、形が変わったりします。",
+    "verified": false
+  },
+  {
+    "id": "s3m-a",
+    "subject": "science",
+    "unitId": "s-3-force-measure",
+    "type": "choice",
+    "prompt": "ばねののびを利用して、力の大きさを測る器具はどれ？",
+    "choices": [
+      "ばねばかり",
+      "温度計",
+      "メスシリンダー"
+    ],
+    "answer": "ばねばかり",
+    "explanation": "ばねばかりは、力が大きいほどばねがよくのびる性質を利用します。",
+    "verified": false
+  },
+  {
+    "id": "s3m-b",
+    "subject": "science",
+    "unitId": "s-3-force-measure",
+    "type": "text",
+    "prompt": "ばねののびを使って力の大きさを測る道具は何ですか？",
+    "answers": [
+      "ばねばかり",
+      "ばね秤"
+    ],
+    "answer": "ばねばかり",
+    "explanation": "ばねばかりの目盛りを読み、力の大きさを調べます。",
+    "verified": false
+  },
+  {
+    "id": "s3s-a",
+    "subject": "science",
+    "unitId": "s-3-force-show",
+    "type": "choice",
+    "prompt": "力を図で表すとき、矢印の向きが表すものは？",
+    "choices": [
+      "力の向き",
+      "力を受ける物の色",
+      "物の温度"
+    ],
+    "answer": "力の向き",
+    "explanation": "力の矢印は、矢印の向きで力の向きを、長さで力の大きさを表します。",
+    "verified": false
+  },
+  {
+    "id": "s3s-b",
+    "subject": "science",
+    "unitId": "s-3-force-show",
+    "type": "text",
+    "prompt": "力を矢印で表したとき、矢印の長さで表すのは何ですか？",
+    "answers": [
+      "力の大きさ"
+    ],
+    "answer": "力の大きさ",
+    "explanation": "矢印が長いほど、表している力は大きくなります。",
+    "verified": false
+  },
+  {
+    "id": "s3b-a",
+    "subject": "science",
+    "unitId": "s-3-force-balance",
+    "type": "choice",
+    "prompt": "一つの物体に二つの力がはたらいても、物体が動き出さない状態を何という？",
+    "choices": [
+      "力がつり合っている",
+      "力が消えている",
+      "力が増えている"
+    ],
+    "answer": "力がつり合っている",
+    "explanation": "反対向きで大きさが等しい二つの力がはたらくと、力はつり合います。",
+    "verified": false
+  },
+  {
+    "id": "s3b-b",
+    "subject": "science",
+    "unitId": "s-3-force-balance",
+    "type": "text",
+    "prompt": "反対向きで大きさが等しい二つの力がはたらく状態を何といいますか？",
+    "answers": [
+      "力のつり合い",
+      "つり合い",
+      "力がつり合っている"
+    ],
+    "answer": "力のつり合い",
+    "explanation": "二つの力がつり合うと、物体の運動の状態は変わりません。",
+    "verified": false
+  },
+  {
+    "id": "s4vs-a",
+    "subject": "science",
+    "unitId": "s-4-volcano-shape",
+    "type": "choice",
+    "prompt": "ねばりけの強い溶岩が多い火山は、どんな形になりやすい？",
+    "choices": [
+      "盛り上がった急な形",
+      "広くなだらかな形",
+      "火口のない平らな形"
+    ],
+    "answer": "盛り上がった急な形",
+    "explanation": "ねばりけが強い溶岩は遠くまで流れにくく、火口の近くにたまりやすいため、急な形になりやすいです。",
+    "verified": false
+  },
+  {
+    "id": "s4vs-b",
+    "subject": "science",
+    "unitId": "s-4-volcano-shape",
+    "type": "text",
+    "prompt": "溶岩のねばりけが強い火山は、斜面が急になりやすいですか、ゆるやかになりやすいですか？",
+    "answers": [
+      "急",
+      "急になりやすい"
+    ],
+    "answer": "急",
+    "explanation": "ねばりけの強い溶岩は流れにくく、火口の近くに積み重なるため、斜面が急になりやすいです。",
+    "verified": false
+  },
+  {
+    "id": "s4ve-a",
+    "subject": "science",
+    "unitId": "s-4-volcano-eruption",
+    "type": "choice",
+    "prompt": "火山の噴火で、火口から空中に飛び出す細かな粒を何という？",
+    "choices": [
+      "火山灰",
+      "砂糖",
+      "水蒸気だけ"
+    ],
+    "answer": "火山灰",
+    "explanation": "火山灰は、噴火で飛び出す細かな岩石や鉱物の粒です。",
+    "verified": false
+  },
+  {
+    "id": "s4ve-b",
+    "subject": "science",
+    "unitId": "s-4-volcano-eruption",
+    "type": "text",
+    "prompt": "噴火で空中に飛び出す、細かな岩石や鉱物の粒を何といいますか？",
+    "answers": [
+      "火山灰"
+    ],
+    "answer": "火山灰",
+    "explanation": "火山灰は風に運ばれて、火口から遠くまで降ることがあります。",
+    "verified": false
+  },
+  {
+    "id": "s4vr-a",
+    "subject": "science",
+    "unitId": "s-4-volcano-rock",
+    "type": "choice",
+    "prompt": "マグマが冷えて固まってできた岩石をまとめて何という？",
+    "choices": [
+      "火成岩",
+      "堆積岩",
+      "石灰岩"
+    ],
+    "answer": "火成岩",
+    "explanation": "マグマが冷え固まってできた岩石を火成岩といいます。",
+    "verified": false
+  },
+  {
+    "id": "s4vr-b",
+    "subject": "science",
+    "unitId": "s-4-volcano-rock",
+    "type": "text",
+    "prompt": "マグマが冷え固まってできる岩石の仲間は何ですか？",
+    "answers": [
+      "火成岩"
+    ],
+    "answer": "火成岩",
+    "explanation": "火成岩には、地下深くでゆっくり固まったものや、地表近くで急に固まったものがあります。",
+    "verified": false
+  },
+  {
+    "id": "s4vl-a",
+    "subject": "science",
+    "unitId": "s-4-volcano-life",
+    "type": "choice",
+    "prompt": "火山の近くで暮らす人が、噴火に備えて日ごろ確認しておくとよいものは？",
+    "choices": [
+      "避難場所と避難経路",
+      "星座の名前",
+      "潮の満ち引きだけ"
+    ],
+    "answer": "避難場所と避難経路",
+    "explanation": "噴火のとき安全に行動できるよう、自治体の情報を確かめ、避難場所や道を家族で確認しておきます。",
+    "verified": false
+  },
+  {
+    "id": "s4vl-b",
+    "subject": "science",
+    "unitId": "s-4-volcano-life",
+    "type": "text",
+    "prompt": "噴火に備えて、自分の地域の避難する場所を示した地図を何といいますか？",
+    "answers": [
+      "ハザードマップ"
+    ],
+    "answer": "ハザードマップ",
+    "explanation": "ハザードマップには、災害の危険がある場所や避難先などが示されています。",
+    "verified": false
+  },
+  {
+    "id": "s4qw-a",
+    "subject": "science",
+    "unitId": "s-4-quake-wave",
+    "type": "choice",
+    "prompt": "地震が起きたとき、最初に伝わる小さなゆれを何という？",
+    "choices": [
+      "初期微動",
+      "主要動",
+      "余震"
+    ],
+    "answer": "初期微動",
+    "explanation": "初期微動は、主要動より先に届く小さなゆれです。",
+    "verified": false
+  },
+  {
+    "id": "s4qw-b",
+    "subject": "science",
+    "unitId": "s-4-quake-wave",
+    "type": "text",
+    "prompt": "地震で、主要動より先に伝わる小さなゆれを何といいますか？",
+    "answers": [
+      "初期微動"
+    ],
+    "answer": "初期微動",
+    "explanation": "初期微動はP波によるゆれで、そのあとに大きな主要動が届きます。",
+    "verified": false
+  },
+  {
+    "id": "s4qp-a",
+    "subject": "science",
+    "unitId": "s-4-quake-place",
+    "type": "choice",
+    "prompt": "地震が地下で発生した場所を何という？",
+    "choices": [
+      "震源",
+      "震央",
+      "火口"
+    ],
+    "answer": "震源",
+    "explanation": "震源は、地震が地下で発生した場所です。地表で震源の真上にあたる地点は震央です。",
+    "verified": false
+  },
+  {
+    "id": "s4qp-b",
+    "subject": "science",
+    "unitId": "s-4-quake-place",
+    "type": "text",
+    "prompt": "地震が地下で発生した場所を何といいますか？",
+    "answers": [
+      "震源"
+    ],
+    "answer": "震源",
+    "explanation": "震源の真上にあたる地表の地点を震央といいます。",
+    "verified": false
+  },
+  {
+    "id": "s4qa-a",
+    "subject": "science",
+    "unitId": "s-4-quake-prepare",
+    "type": "choice",
+    "prompt": "地震への備えとして、家具の置き方で大切なことは？",
+    "choices": [
+      "倒れないように固定する",
+      "高い棚の上に重い物を置く",
+      "出口の前に置く"
+    ],
+    "answer": "倒れないように固定する",
+    "explanation": "家具が倒れるとけがや避難の妨げになるため、固定し、出口をふさがないようにします。",
+    "verified": false
+  },
+  {
+    "id": "s4qa-b",
+    "subject": "science",
+    "unitId": "s-4-quake-prepare",
+    "type": "text",
+    "prompt": "地震に備え、家具が倒れないようにしておくことを何といいますか？",
+    "answers": [
+      "家具の固定",
+      "固定"
+    ],
+    "answer": "家具の固定",
+    "explanation": "家具を固定し、非常持ち出し品を準備するなど、できる備えをしておきましょう。",
+    "verified": false
+  },
+  {
+    "id": "s4sf-a",
+    "subject": "science",
+    "unitId": "s-4-strata-form",
+    "type": "choice",
+    "prompt": "れきや砂、泥などが積み重なってできたものを何という？",
+    "choices": [
+      "地層",
+      "火口",
+      "震源"
+    ],
+    "answer": "地層",
+    "explanation": "れきや砂、泥などが積み重なり、層のようになったものを地層といいます。",
+    "verified": false
+  },
+  {
+    "id": "s4sf-b",
+    "subject": "science",
+    "unitId": "s-4-strata-form",
+    "type": "text",
+    "prompt": "れき・砂・泥などが積み重なってできた層を何といいますか？",
+    "answers": [
+      "地層"
+    ],
+    "answer": "地層",
+    "explanation": "地層を調べると、その場所の大地の過去を知る手がかりになります。",
+    "verified": false
+  },
+  {
+    "id": "s4sr-a",
+    "subject": "science",
+    "unitId": "s-4-strata-rock",
+    "type": "choice",
+    "prompt": "砂や泥などが積もり、長い時間をかけて固まった岩石を何という？",
+    "choices": [
+      "堆積岩",
+      "火成岩",
+      "結晶"
+    ],
+    "answer": "堆積岩",
+    "explanation": "堆積物が押し固められてできた岩石を堆積岩といいます。",
+    "verified": false
+  },
+  {
+    "id": "s4sr-b",
+    "subject": "science",
+    "unitId": "s-4-strata-rock",
+    "type": "text",
+    "prompt": "積もったれき・砂・泥などが固まってできた岩石を何といいますか？",
+    "answers": [
+      "堆積岩"
+    ],
+    "answer": "堆積岩",
+    "explanation": "堆積岩には、粒の大きさやもとになった物質によるちがいがあります。",
+    "verified": false
+  },
+  {
+    "id": "s4ss-a",
+    "subject": "science",
+    "unitId": "s-4-strata-fossil",
+    "type": "choice",
+    "prompt": "地層の中から見つかり、昔の生物のようすを伝えるものは？",
+    "choices": [
+      "化石",
+      "溶岩",
+      "火山弾"
+    ],
+    "answer": "化石",
+    "explanation": "化石は、昔の生物のからだや生活のあとが地層に残ったものです。",
+    "verified": false
+  },
+  {
+    "id": "s4ss-b",
+    "subject": "science",
+    "unitId": "s-4-strata-fossil",
+    "type": "text",
+    "prompt": "地層に残された昔の生物のからだや生活のあとを何といいますか？",
+    "answers": [
+      "化石"
+    ],
+    "answer": "化石",
+    "explanation": "化石から、地層ができた時代の環境や生物を考えることができます。",
+    "verified": false
+  },
+  {
+    "id": "s4sc-a",
+    "subject": "science",
+    "unitId": "s-4-strata-change",
+    "type": "choice",
+    "prompt": "地層が横から強く押されて曲がった構造を何という？",
+    "choices": [
+      "しゅう曲",
+      "断層",
+      "火道"
+    ],
+    "answer": "しゅう曲",
+    "explanation": "地層が横から押されて曲がった構造を、しゅう曲といいます。",
+    "verified": false
+  },
+  {
+    "id": "s4sc-b",
+    "subject": "science",
+    "unitId": "s-4-strata-change",
+    "type": "text",
+    "prompt": "地層が横から押され、曲がってできた構造を何といいますか？",
+    "answers": [
+      "しゅう曲",
+      "褶曲"
+    ],
+    "answer": "しゅう曲",
+    "explanation": "地層に大きな力が加わると、曲がったり、ずれたりすることがあります。",
+    "verified": false
+  },
+  {
+    "id": "s4sh-a",
+    "subject": "science",
+    "unitId": "s-4-strata-history",
+    "type": "choice",
+    "prompt": "地層や化石を観察すると、何をたどる手がかりになる？",
+    "choices": [
+      "その土地の大地の歴史",
+      "明日の天気",
+      "星の動きだけ"
+    ],
+    "answer": "その土地の大地の歴史",
+    "explanation": "地層の重なりや化石を調べると、その土地で過去に起きた変化を考えられます。",
+    "verified": false
+  },
+  {
+    "id": "s4sh-b",
+    "subject": "science",
+    "unitId": "s-4-strata-history",
+    "type": "text",
+    "prompt": "地層や化石を手がかりに考える、その土地の過去の変化を何といいますか？",
+    "answers": [
+      "大地の歴史",
+      "土地の歴史"
+    ],
+    "answer": "大地の歴史",
+    "explanation": "身近な崖や地形にも、長い時間にわたる大地の変化が記録されています。",
+    "verified": false
+  }
+]

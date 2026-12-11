@@ -1,0 +1,10 @@
+[
+  {"id":"g-eu-1","subject":"geography","unitId":"g-europe-overview","type":"choice","prompt":"ヨーロッパの国々が互いに近い距離で暮らすため、国境を越える交流で大切なのは？","choices":["交通とお互いの理解","砂漠だけを利用すること","海岸を使わないこと"],"answer":"交通とお互いの理解","explanation":"国同士が近いヨーロッパでは、鉄道や道路、文化の交流が発展しています。","verified":false},
+  {"id":"g-eu-2","subject":"geography","unitId":"g-europe-union","type":"text","prompt":"ヨーロッパの多くの国が協力するためにつくられた組織を何といいますか？","answers":["EU","欧州連合","ヨーロッパ連合"],"answer":"EU（欧州連合）","explanation":"EUは、加盟国が経済や生活のルールについて協力する組織です。","verified":false},
+  {"id":"g-eu-3","subject":"geography","unitId":"g-europe-agriculture","type":"choice","prompt":"ヨーロッパ西部で温暖な気候を利用して栽培される代表的な作物は？","choices":["ぶどう","さとうきび","やしの実"],"answer":"ぶどう","explanation":"暖かく日ざしの多い地域ではぶどうなどを栽培し、ワインの原料にも使います。","verified":false},
+  {"id":"g-eu-4","subject":"geography","unitId":"g-europe-industry","type":"text","prompt":"自動車などを部品ごとに別の国で作り、国境を越えて組み立てる生産を何といいますか？","answers":["国際分業","国境を越える工業生産","分業"],"answer":"国際分業","explanation":"得意な工程を各国が担当することで、製品を効率よく作っています。","verified":false},
+  {"id":"g-eu-5","subject":"geography","unitId":"g-europe-sustainability","type":"choice","prompt":"持続可能な社会づくりで、資源を使うだけでなく大切にする考え方は？","choices":["3R","小麦一本","大規模な森林伐採"],"answer":"3R","explanation":"ごみを減らし、再び使える資源を大切にする考え方です。","verified":false},
+  {"id":"g-eu-6","subject":"geography","unitId":"g-europe-russia","type":"text","prompt":"ヨーロッパとアジアにまたがり、世界でも大きな面積を持つ国は？","answers":["ロシア","ロシア連邦"],"answer":"ロシア連邦","explanation":"ロシアは広い平野と寒冷な地域を持ち、東西に長い国土があります。","verified":false},
+  {"id":"g-af-1","subject":"geography","unitId":"g-africa-overview","type":"choice","prompt":"アフリカ大陸を横切る大きな赤道は、どのような気候帯を通りやすい？","choices":["熱帯の気候帯","極地の氷地帯","温帯ばかり"],"answer":"熱帯の気候帯","explanation":"赤道付近は高温多雨になりやすい熱帯の気候です。","verified":false},
+  {"id":"g-hokkaido-1","subject":"geography","unitId":"g-europe-overview","type":"text","prompt":"室蘭市がある北海道の地方はどこですか？","answers":["胆振地方","胆振"],"answer":"胆振地方","explanation":"室蘭市は北海道南部の胆振地方にあります。","verified":false}
+]

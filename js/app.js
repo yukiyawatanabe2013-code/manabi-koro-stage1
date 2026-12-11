@@ -21,10 +21,14 @@ const app = document.querySelector("#app");
 
 async function start() {
   try {
-    [curriculum, questions] = await Promise.all([
-      loadJson("data/curriculum.json"),
-      loadJson("data/questions.json")
-    ]);
+    if (window.MANABI_DATA) {
+      ({ curriculum, questions } = window.MANABI_DATA);
+    } else {
+      [curriculum, questions] = await Promise.all([
+        loadJson("data/curriculum.json"),
+        loadJson("data/questions.json")
+      ]);
+    }
     state = loadState();
     document.addEventListener("click", handleClick);
     document.addEventListener("change", handleChange);
